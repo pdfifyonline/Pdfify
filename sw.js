@@ -1,6 +1,6 @@
 // PDFify service worker: network first, so visitors always get the newest site.
 // Cached copies are used only when the network is not available.
-const CACHE = 'pdfify-v1';
+const CACHE = 'pdfify-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

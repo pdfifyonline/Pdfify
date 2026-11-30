@@ -56,7 +56,7 @@
             --primary-red: #e5322d;
             --primary-hover: #c8231f;
             --dark-navy: #1f2430;
-            --light-bg: #f8f9fa;
+            --light-bg: #ffffff;
             --border-color: #e2e8f0;
             --card-shadow: 0 2px 8px rgba(0,0,0,0.04);
         }
@@ -129,10 +129,10 @@
 
         .main-container { max-width: 650px; margin: 0 auto; padding: 15px; flex: 1; width: 100%; }
         
-        /* iLovePDF Style Single Column Full-Width Long Cards */
-        .tools-grid { display: flex; flex-direction: column; gap: 12px; }
+        /* Single Column Full-Width Long Cards */
+        .tools-grid { display: flex; flex-direction: column; gap: 20px; }
 
-        .tool-card { background: #ffffff; border-radius: 12px; padding: 16px 20px; box-shadow: var(--card-shadow); border: 1px solid #edf2f7; transition: all 0.2s ease; cursor: pointer; display: flex; align-items: flex-start; gap: 16px; text-decoration: none; }
+        .tool-card { background: #ffffff; border-radius: 24px; padding: 20px 24px; box-shadow: 0 5px 30px rgba(22,22,22,.10); border: 1px solid #edf2f7; transition: all 0.2s ease; cursor: pointer; display: flex; align-items: flex-start; gap: 16px; text-decoration: none; }
         .tool-card:hover { transform: translateY(-1px); border-color: #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
         .tool-icon { font-size: 26px; color: var(--primary-red); min-width: 32px; text-align: center; margin-top: 2px; }
         .tool-info { display: flex; flex-direction: column; }
@@ -148,6 +148,32 @@
         .footer-col a:hover { color: #fff; }
         .footer-bottom { max-width: 1240px; margin: 20px auto 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 12px; color: #a0aec0; }
     </style>
+<style id="pdfify-search-css">
+.tool-search{display:block;width:100%;max-width:560px;margin:0 auto 18px;padding:14px 20px;border:1px solid #d9dee5;border-radius:999px;font-size:15px;background:#fff;box-shadow:0 2px 10px rgba(22,22,22,.06);outline:none}
+.tool-search:focus{border-color:#e5322d;box-shadow:0 0 0 3px rgba(229,50,45,.15)}
+.tool-card .tool-icon{color:#e5322d}
+</style>
+<style id="hdr-auth-css">
+.hdr-login{color:#1f2937;text-decoration:none;font-size:13px;font-weight:700;padding:7px 12px}
+.hdr-signup{background:#e5322d;color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px}
+@media (max-width:420px){.hdr-login{display:none}}
+</style>
+<style id="pdfify-look">
+body{background:#f6f5f9 !important}
+.hero-section{text-align:center;padding:28px 12px 8px}
+.hero-title{font-size:34px;line-height:1.15;font-weight:800;color:#1f2430;margin:0 0 10px}
+.hero-section .sub-text{font-size:16px;color:#4b5563;margin:0 0 18px}
+.filter-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px}
+.tag-btn{border:1px solid #d1d5db !important;border-radius:999px !important;background:#fff !important;color:#1f2430 !important;padding:10px 18px !important;font-size:14px !important;font-weight:600 !important;cursor:pointer}
+.tag-btn.active{background:#1f2430 !important;color:#fff !important;border-color:#1f2430 !important}
+.tools-grid{gap:16px !important}
+.tool-card{border-radius:24px !important;padding:22px 24px !important;background:#fff !important;border:1px solid #ecebf1 !important;box-shadow:0 5px 30px 0 rgba(22,22,22,.08) !important}
+.tool-card .tool-icon{width:52px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:14px;background:#fdecec;font-size:22px !important;flex-shrink:0}
+.tool-card h3{font-size:17px;color:#1f2430;margin:0 0 4px}
+.tool-card p{font-size:14px;color:#5b6472;margin:0;line-height:1.5}
+.tool-search{border-radius:999px !important;border:1px solid #d1d5db !important;padding:15px 22px !important;background:#fff !important}
+@media (max-width:640px){.hero-title{font-size:26px}.tool-card{padding:18px !important}}
+</style>
 </head>
 <body>
     <header>
@@ -158,181 +184,24 @@
             </div>
             <div class="header-right">
                 <button class="install-btn" id="installBtn" onclick="installApp()"><i class="fa-solid fa-download"></i> Install</button>
-                <button class="share-btn" onclick="nativeShare()"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                <a href="/login/" class="hdr-login">Log in</a><a href="/signup/" class="hdr-signup">Sign up</a>
                 <div class="grid-menu-btn" onclick="toggleRightDrawer()" title="Ecosystem Menu"><i class="fa-solid fa-grip-vertical"></i></div>
             </div>
         </div>
     </header>
     <div class="drawer-overlay" id="overlay" onclick="closeAllDrawers()"></div>
 
-    <!-- LEFT DRAWER: 34 Tools Listing -->
-    <div class="left-drawer" id="left-drawer">
-        <div class="drawer-header">
-            <span>PDFify online (38 Tools)</span>
-            <i class="fa-solid fa-xmark" onclick="toggleLeftDrawer()" style="cursor: pointer;"></i>
-        </div>
-        <div class="drawer-section">
-            <h4>ORGANIZE PDF</h4>
-            <ul>
-                <li><a href="/merge-pdf/"><i class="fa-solid fa-object-group"></i> Merge PDF</a></li>
-                <li><a href="/split-pdf/"><i class="fa-solid fa-scissors"></i> Split PDF</a></li>
-                <li><a href="/remove-pages/"><i class="fa-solid fa-trash-can"></i> Remove Pages</a></li>
-                <li><a href="/extract-pages/"><i class="fa-solid fa-file-export"></i> Extract Pages</a></li>
-                <li><a href="/organize-pdf/"><i class="fa-solid fa-table-cells-large"></i> Organize PDF</a></li>
-            </ul>
-        </div>
-        <div class="drawer-section">
-            <h4>OPTIMIZE PDF</h4>
-            <ul>
-                <li><a href="/compress-pdf/"><i class="fa-solid fa-compress"></i> Compress PDF</a></li>
-                <li><a href="/repair-pdf/"><i class="fa-solid fa-wrench"></i> Repair PDF</a></li>
-                <li><a href="/scan-pdf/"><i class="fa-solid fa-camera"></i> Scan to PDF</a></li>
-                <li><a href="/ocr-pdf/"><i class="fa-solid fa-eye"></i> OCR PDF</a></li>
-            </ul>
-        </div>
-        <div class="drawer-section">
-            <h4>CONVERT TO PDF</h4>
-            <ul>
-                <li><a href="/jpg-to-pdf/"><i class="fa-solid fa-image"></i> JPG to PDF</a></li>
-                <li><a href="/png-to-pdf/"><i class="fa-solid fa-file-image"></i> PNG to PDF</a></li>
-                <li><a href="/word-to-pdf/"><i class="fa-solid fa-file-word"></i> WORD to PDF</a></li>
-                <li><a href="/html-to-pdf/"><i class="fa-solid fa-code"></i> HTML to PDF</a></li>
-                <li><a href="/text-to-document/"><i class="fa-solid fa-file-lines"></i> Text to Document</a></li>
-                <li><a href="/excel-to-pdf/"><i class="fa-solid fa-file-excel"></i> EXCEL to PDF</a></li>
-                <li><a href="/powerpoint-to-pdf/"><i class="fa-solid fa-file-powerpoint"></i> POWERPOINT to PDF</a></li>
-            </ul>
-        </div>
-        <div class="drawer-section">
-            <h4>CONVERT FROM PDF</h4>
-            <ul>
-                <li><a href="/pdf-to-word/"><i class="fa-solid fa-file-word"></i> PDF to WORD</a></li>
-                <li><a href="/pdf-to-jpg/"><i class="fa-solid fa-file-image"></i> PDF to JPG</a></li>
-                <li><a href="/pdf-to-png/"><i class="fa-solid fa-images"></i> PDF to PNG</a></li>
-                <li><a href="/pdf-to-powerpoint/"><i class="fa-solid fa-file-powerpoint"></i> PDF to POWERPOINT</a></li>
-                <li><a href="/pdf-to-pdfa/"><i class="fa-solid fa-box-archive"></i> PDF to PDF/A</a></li>
-                <li><a href="/pdf-to-excel/"><i class="fa-solid fa-file-excel"></i> PDF to EXCEL</a></li>
-                <li><a href="/pdf-to-text/"><i class="fa-solid fa-copy"></i> Copy PDF Text</a></li>
-                <li><a href="/pdf-to-markdown/"><i class="fa-solid fa-hashtag"></i> PDF to Markdown</a></li>
-            </ul>
-        </div>
-        <div class="drawer-section">
-            <h4>EDIT & SECURITY</h4>
-            <ul>
-                <li><a href="/edit-pdf/"><i class="fa-solid fa-pen-to-square"></i> Edit PDF</a></li>
-                <li><a href="/rotate-pdf/"><i class="fa-solid fa-rotate"></i> Rotate PDF</a></li>
-                <li><a href="/crop-pdf/"><i class="fa-solid fa-crop-simple"></i> Crop PDF</a></li>
-                <li><a href="/add-page-numbers/"><i class="fa-solid fa-list-ol"></i> Add Page Numbers</a></li>
-                <li><a href="/watermark-pdf/"><i class="fa-solid fa-droplet"></i> Watermark PDF</a></li>
-                <li><a href="/sign-pdf/"><i class="fa-solid fa-signature"></i> Sign PDF</a></li>
-                <li><a href="/redact-pdf/"><i class="fa-solid fa-user-secret"></i> Redact PDF</a></li>
-                <li><a href="/unlock-pdf/"><i class="fa-solid fa-unlock"></i> Unlock PDF</a></li>
-                <li><a href="/pro-pdf-edit/"><i class="fa-solid fa-pen-ruler"></i> Pro PDF Edit</a></li>
-                <li><a href="/protect-pdf/"><i class="fa-solid fa-lock"></i> Protect PDF</a></li>
-                <li><a href="/compare-pdf/"><i class="fa-solid fa-code-compare"></i> Compare PDF</a></li>
-                <li><a href="/fill-pdf-form/"><i class="fa-solid fa-file-pen"></i> PDF Forms</a></li>
-                <li><a href="/summarize-pdf/"><i class="fa-solid fa-list-check"></i> Summarize PDF</a></li>
-                <li><a href="/translate-pdf/"><i class="fa-solid fa-language"></i> Translate PDF</a></li>
-            </ul>
-        </div>
-    </div>
-
+    <!-- LEFT DRAWER -->
+    <div class="left-drawer" id="left-drawer"><div class="drawer-header"><i class="fa-solid fa-xmark" onclick="toggleLeftDrawer()" style="cursor:pointer;margin-left:auto"></i></div><div class="drawer-section"><h4>ACCOUNT</h4><ul><li><a href="/login/"><i class="fa-solid fa-right-to-bracket" style="color:var(--primary-red);"></i> Log in</a></li><li><a href="/signup/"><i class="fa-solid fa-user-plus" style="color:var(--primary-red);"></i> Create free account</a></li><li><a href="/account/"><i class="fa-solid fa-circle-user" style="color:var(--primary-red);"></i> My account</a></li><li><a href="/forgot-password/"><i class="fa-solid fa-key" style="color:var(--primary-red);"></i> Forgot password</a></li></ul></div><div class="drawer-section"><h4>PDFIFY</h4><ul><li><a href="/"><i class="fa-solid fa-house" style="color:var(--primary-red);"></i> Home</a></li><li><a href="/tools/"><i class="fa-solid fa-table-cells-large" style="color:var(--primary-red);"></i> All tools</a></li><li><a href="/features/"><i class="fa-solid fa-star" style="color:var(--primary-red);"></i> Features</a></li><li><a href="/security/"><i class="fa-solid fa-shield-halved" style="color:var(--primary-red);"></i> Security</a></li><li><a href="/about/"><i class="fa-solid fa-circle-info" style="color:var(--primary-red);"></i> About us</a></li></ul></div><div class="drawer-section"><h4>HELP &amp; LEGAL</h4><ul><li><a href="/faq/"><i class="fa-solid fa-circle-question" style="color:var(--primary-red);"></i> FAQ</a></li><li><a href="/contact/"><i class="fa-solid fa-envelope" style="color:var(--primary-red);"></i> Contact</a></li><li><a href="/privacy/"><i class="fa-solid fa-scale-balanced" style="color:var(--primary-red);"></i> Privacy Policy</a></li><li><a href="/terms/"><i class="fa-solid fa-file-contract" style="color:var(--primary-red);"></i> Terms of Service</a></li></ul></div></div>
     <!-- RIGHT DRAWER -->
     <div class="right-drawer" id="right-drawer">
-        <div class="drawer-header">
-            <i class="fa-solid fa-xmark" onclick="toggleRightDrawer()" style="cursor: pointer; margin-left: auto;"></i>
-        </div>
-        
-        <div class="drawer-section">
-            <h4>OTHER PRODUCTS</h4>
-            <ul>
-                <li>
-                    <a href="/">
-                        <i class="fa-solid fa-heart" style="color:var(--primary-red); font-size: 16px;"></i>
-                        <div>PDFify PDF Tools<span class="product-desc">Simplify document management</span></div>
-                    </a>
-                </li>
-                <li>
-                    <a href="/pdfify-image/">
-                        <i class="fa-solid fa-image" style="color:#7c3aed; font-size: 16px;"></i>
-                        <div>PDFify Image<span class="product-desc">Effortless image editing</span></div>
-                    </a>
-                </li>
-                <li>
-                    <a href="/sign-pdf/">
-                        <i class="fa-solid fa-signature" style="color:#2563eb; font-size: 16px;"></i>
-                        <div>PDFify Sign<span class="product-desc">e-Signing made simple & secure</span></div>
-                    </a>
-                </li>
-                <li>
-                    <a href="/pdfify-api/">
-                        <i class="fa-solid fa-terminal" style="color:#0d9488; font-size: 16px;"></i>
-                        <div>PDFify API<span class="product-desc">Document automation & free account setup</span></div>
-                    </a>
-                <a href="/developers/">
-                        <i class="fa-solid fa-code" style="color:#0d9488; font-size: 16px;"></i>
-                        <div>Developer portal<span class="product-desc">Document automation & free account setup</span></div>
-                    </a>
-                </li>
-                <li>
-                    <a href="/integrations/">
-                        <i class="fa-solid fa-plug" style="color:#f59e0b; font-size: 16px;"></i>
-                        <div>Integrations<span class="product-desc">Zapier, Make, WordPress...</span></div>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <div class="drawer-section">
-            <h4>SOLUTIONS</h4>
-            <ul>
-                <li>
-                    <a href="/business/">
-                        <i class="fa-solid fa-briefcase" style="color:var(--primary-red); font-size: 16px;"></i>
-                        <div>Business<span class="product-desc">Streamlined PDF editing and workflows for business teams</span></div>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <div class="drawer-section">
-            <h4>APPLICATIONS</h4>
-            <ul>
-                <li>
-                    <button type="button" class="app-install-btn" onclick="installFromMenu()">
+<div class="drawer-header"><i class="fa-solid fa-xmark" onclick="toggleRightDrawer()" style="cursor: pointer; margin-left: auto;"></i></div>
+<div class="drawer-section"><h4>OTHER PRODUCTS</h4><ul><li><a href="/"><i class="fa-solid fa-heart" style="color:var(--primary-red); font-size: 16px;"></i> <div>PDFify PDF Tools<span class="product-desc">Simplify document management</span></div></a></li><li><a href="/pdfify-image/"><i class="fa-solid fa-image" style="color:#7c3aed; font-size: 16px;"></i> <div>PDFify Image<span class="product-desc">Effortless image editing</span></div></a></li><li><a href="/sign-pdf/"><i class="fa-solid fa-signature" style="color:#2563eb; font-size: 16px;"></i> <div>PDFify Sign<span class="product-desc">e-Signing made simple &amp; secure</span></div></a></li></ul></div><div class="drawer-section"><h4>APPLICATIONS</h4><ul><li><button type="button" class="app-install-btn" onclick="installFromMenu()">
                         <img src="data:image/png;base64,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" alt="" width="38" height="38">
                         <div><b>Install App</b><span>Install PDFify on your computer</span></div>
-                    </button>
-                </li>
-                <li>
-                    <a href="/mobile-app/">
-                        <i class="fa-solid fa-mobile-screen" style="color:var(--primary-red); font-size: 16px;"></i>
-                        <div>Mobile App<span class="product-desc">Available for iOS and Android</span></div>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <div class="drawer-section">
-            <h4>GENERAL INFORMATION</h4>
-            <ul>
-                <li><a href="/pricing/"><i class="fa-solid fa-tags" style="color:var(--primary-red);"></i> Pricing</a></li>
-                <li><a href="/security/"><i class="fa-solid fa-shield-halved" style="color:var(--primary-red);"></i> Security</a></li>
-                <li><a href="/features/"><i class="fa-solid fa-star" style="color:var(--primary-red);"></i> Features</a></li>
-                <li><a href="/about/"><i class="fa-solid fa-circle-info" style="color:var(--primary-red);"></i> About Us</a></li>
-            </ul>
-        </div>
-
-        <div class="drawer-section">
-            <h4>HELP</h4>
-            <ul>
-                <li><a href="/faq/"><i class="fa-solid fa-circle-question" style="color:var(--primary-red);"></i> FAQ</a></li>
-                <li><a href="/tools/"><i class="fa-solid fa-screwdriver-wrench" style="color:var(--primary-red);"></i> Tools</a></li>
-                <li><a href="/privacy/"><i class="fa-solid fa-scale-balanced" style="color:var(--primary-red);"></i> Legal & Privacy</a></li>
-                <li><a href="/contact/"><i class="fa-solid fa-envelope" style="color:var(--primary-red);"></i> Contact</a></li>
-            </ul>
-        </div>
-
-        <div class="drawer-section">
+                    </button></li><li><a href="/mobile-app/"><i class="fa-solid fa-mobile-screen" style="color:var(--primary-red); font-size: 16px;"></i> <div>Mobile App<span class="product-desc">Web app and Android APK</span></div></a></li><li><a href="" id="apk-link" data-apk-link="true" style="opacity:.6" onclick="return false"><i class="fa-brands fa-android" style="color:#3ddc84; font-size: 16px;"></i> <div>Download Android APK<span class="product-desc">Coming soon</span></div></a></li></ul></div>
+<div class="drawer-section"><h4>GENERAL INFORMATION</h4><ul><li><a href="/security/"><i class="fa-solid fa-shield-halved" style="color:var(--primary-red);"></i> Security</a></li><li><a href="/features/"><i class="fa-solid fa-star" style="color:var(--primary-red);"></i> Features</a></li><li><a href="/about/"><i class="fa-solid fa-circle-info" style="color:var(--primary-red);"></i> About Us</a></li></ul></div><div class="drawer-section"><h4>HELP</h4><ul><li><a href="/faq/"><i class="fa-solid fa-circle-question" style="color:var(--primary-red);"></i> FAQ</a></li><li><a href="/tools/"><i class="fa-solid fa-screwdriver-wrench" style="color:var(--primary-red);"></i> Tools</a></li><li><a href="/privacy/"><i class="fa-solid fa-scale-balanced" style="color:var(--primary-red);"></i> Legal &amp; Privacy</a></li><li><a href="/contact/"><i class="fa-solid fa-envelope" style="color:var(--primary-red);"></i> Contact</a></li></ul></div>
+<div class="drawer-section">
             <h4>OFFICIAL CHANNELS</h4>
             <ul>
                 <li><a href="https://fb.pdfify.online" target="_blank"><i class="fa-brands fa-facebook" style="color: #1877f2;"></i> Facebook Page</a></li>
@@ -340,19 +209,19 @@
                 <li><a href="https://www.youtube.com/@pdfify.online" target="_blank"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> YouTube Channel</a></li>
             </ul>
         </div>
-
-        <div class="auth-buttons">
+<div class="auth-buttons">
             <a href="/login/" class="btn-login">Login / Sign In</a>
             <a href="/signup/" class="btn-signup">Create Free Account</a>
         </div>
-    </div>
-
+</div>
     <!-- MAIN CONTAINER -->
     <div class="main-container">
         <div id="view-home">
             <div class="hero-section">
-                <p class="sub-text">100% FREE & easy to use online PDF converter, editor and AI utilities.</p>
-                <div class="filter-tags">
+                <h1 class="hero-title">All your PDF tools in one place</h1>
+            <p class="sub-text">100% FREE & easy to use online PDF converter, editor and AI utilities.</p>
+                <input type="search" id="tool-search" class="tool-search" placeholder="Search tools..." aria-label="Search tools" autocomplete="off">
+<div class="filter-tags">
                     <button class="tag-btn active" onclick="filterTools('all')">All</button>
                     <button class="tag-btn" onclick="filterTools('organize')">Organize PDF</button>
                     <button class="tag-btn" onclick="filterTools('optimize')">Optimize PDF</button>
@@ -361,7 +230,7 @@
                 </div>
             </div>
 
-            <!-- TOOLS GRID: iLovePDF Style Long Stacked List (34 Tools) -->
+            <!-- TOOLS GRID: long stacked list -->
             <div class="tools-grid" id="home-tools-grid">
                 <!-- Top Priority Tools -->
                 <a href="/pdf-to-word/" class="tool-card" data-cat="convert">
@@ -568,6 +437,18 @@
         if (a) { a.textContent = 'My Account'; a.setAttribute('href', '/account/'); }
         if (b) { b.textContent = 'Log out'; b.setAttribute('href', '/login/'); b.addEventListener('click', function () { try { localStorage.removeItem('pdfify_session'); } catch (e) {} }); }
     })();
+</script>
+<script id="pdfify-search-js">
+(function(){
+  var box=document.getElementById("tool-search"); if(!box) return;
+  box.addEventListener("input",function(){
+    var q=box.value.trim().toLowerCase();
+    document.querySelectorAll("#home-tools-grid .tool-card").forEach(function(c){
+      var t=(c.textContent||"").toLowerCase();
+      c.style.display=(!q||t.indexOf(q)>-1)?"":"none";
+    });
+  });
+})();
 </script>
 </body>
 </html>

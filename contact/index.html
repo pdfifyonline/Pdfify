@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | PDFify Online</title>
-    <meta name="description" content="Contact PDFify for questions, feedback or business enquiries.">
+    <meta name="description" content="Contact PDFify for questions and feedback.">
     <meta name="author" content="Muhammad Kamran">
     <meta name="pdfify-build" content="20261116">
 
@@ -220,7 +220,7 @@ footer { background: var(--dark-navy); color: #ffffff; padding: 25px 15px; margi
    Edit this file once and every page updates. */
 (function () {
     'use strict';
-    var D = {"groups": [{"name": "Organize PDF", "tools": [{"slug": "merge-pdf", "name": "Merge PDF", "icon": "fa-object-group"}, {"slug": "split-pdf", "name": "Split PDF", "icon": "fa-scissors"}, {"slug": "remove-pages", "name": "Remove Pages", "icon": "fa-trash-can"}, {"slug": "extract-pages", "name": "Extract Pages", "icon": "fa-file-export"}, {"slug": "organize-pdf", "name": "Organize PDF", "icon": "fa-table-cells-large"}]}, {"name": "Optimize PDF", "tools": [{"slug": "compress-pdf", "name": "Compress PDF", "icon": "fa-compress"}, {"slug": "repair-pdf", "name": "Repair PDF", "icon": "fa-wrench"}, {"slug": "scan-pdf", "name": "Scan to PDF", "icon": "fa-camera"}, {"slug": "ocr-pdf", "name": "OCR PDF", "icon": "fa-eye"}]}, {"name": "Convert to PDF", "tools": [{"slug": "jpg-to-pdf", "name": "JPG to PDF", "icon": "fa-image"}, {"slug": "png-to-pdf", "name": "PNG to PDF", "icon": "fa-file-image"}, {"slug": "word-to-pdf", "name": "WORD to PDF", "icon": "fa-file-word"}, {"slug": "html-to-pdf", "name": "HTML to PDF", "icon": "fa-code"}, {"slug": "text-to-document", "name": "Text to Document", "icon": "fa-file-lines"}, {"slug": "excel-to-pdf", "name": "EXCEL to PDF", "icon": "fa-file-excel"}, {"slug": "powerpoint-to-pdf", "name": "POWERPOINT to PDF", "icon": "fa-file-powerpoint"}]}, {"name": "Convert from PDF", "tools": [{"slug": "pdf-to-word", "name": "PDF to WORD", "icon": "fa-file-word"}, {"slug": "pdf-to-jpg", "name": "PDF to JPG", "icon": "fa-file-image"}, {"slug": "pdf-to-png", "name": "PDF to PNG", "icon": "fa-images"}, {"slug": "pdf-to-powerpoint", "name": "PDF to POWERPOINT", "icon": "fa-file-powerpoint"}, {"slug": "pdf-to-pdfa", "name": "PDF to PDF/A", "icon": "fa-box-archive"}, {"slug": "pdf-to-excel", "name": "PDF to EXCEL", "icon": "fa-file-excel"}, {"slug": "pdf-to-text", "name": "Copy PDF Text", "icon": "fa-copy"}, {"slug": "pdf-to-markdown", "name": "PDF to Markdown", "icon": "fa-hashtag"}]}, {"name": "Edit & Security", "tools": [{"slug": "edit-pdf", "name": "Edit PDF", "icon": "fa-pen-to-square"}, {"slug": "rotate-pdf", "name": "Rotate PDF", "icon": "fa-rotate"}, {"slug": "crop-pdf", "name": "Crop PDF", "icon": "fa-crop-simple"}, {"slug": "add-page-numbers", "name": "Add Page Numbers", "icon": "fa-list-ol"}, {"slug": "watermark-pdf", "name": "Watermark PDF", "icon": "fa-droplet"}, {"slug": "sign-pdf", "name": "Sign PDF", "icon": "fa-signature"}, {"slug": "redact-pdf", "name": "Redact PDF", "icon": "fa-user-secret"}, {"slug": "unlock-pdf", "name": "Unlock PDF", "icon": "fa-unlock"}, {"slug": "pro-pdf-edit", "name": "Pro PDF Edit", "icon": "fa-pen-ruler"}, {"slug": "protect-pdf", "name": "Protect PDF", "icon": "fa-lock"}, {"slug": "compare-pdf", "name": "Compare PDF", "icon": "fa-code-compare"}, {"slug": "fill-pdf-form", "name": "PDF Forms", "icon": "fa-file-pen"}, {"slug": "summarize-pdf", "name": "Summarize PDF", "icon": "fa-list-check"}, {"slug": "translate-pdf", "name": "Translate PDF", "icon": "fa-language"}]}], "products": [["pdfify-api", "PDFify API", "fa-terminal"], ["developers", "Developer portal", "fa-code"], ["pdfify-image", "PDFify Image", "fa-image"], ["business", "Business", "fa-briefcase"], ["integrations", "Integrations", "fa-plug"]], "company": [["features", "Features", "fa-star"], ["pricing", "Pricing", "fa-tags"], ["security", "Security", "fa-shield-halved"], ["about", "About us", "fa-circle-info"], ["faq", "FAQ", "fa-circle-question"], ["contact", "Contact", "fa-envelope"]], "email": "pdfify963@gmail.com", "address": "Al Amarat Al Mahaj 119, Muscat, Oman"};
+    var D = {"groups": [], "products": [["pdfify-image", "PDFify Image", "fa-image"]], "company": [["features", "Features", "fa-star"], ["security", "Security", "fa-shield-halved"], ["about", "About us", "fa-circle-info"], ["faq", "FAQ", "fa-circle-question"], ["contact", "Contact", "fa-envelope"]], "email": "pdfify963@gmail.com", "address": "Al Amarat Al Mahaj 119, Muscat, Oman"};
     var ROOT = '/';
     var loggedIn = false;
     try { var ss = JSON.parse(localStorage.getItem('pdfify_session') || 'null'); loggedIn = !!(ss && ss.access_token && (ss.expires_at || 0) * 1000 > Date.now() - 30 * 86400000); } catch (e) { loggedIn = false; }
@@ -249,7 +249,7 @@ footer { background: var(--dark-navy); color: #ffffff; padding: 25px 15px; margi
 
     var footer =
         '<footer><div class="footer-container">' +
-        '<div class="footer-col"><h4>PDFify</h4><ul><li><a href="' + H('') + '">Home</a></li><li><a href="' + H('tools/') + '">All tools</a></li><li><a href="' + H('features/') + '">Features</a></li><li><a href="' + H('pricing/') + '">Pricing</a></li><li><a href="' + H('about/') + '">About us</a></li></ul></div>' +
+        '<div class="footer-col"><h4>PDFify</h4><ul><li><a href="' + H('') + '">Home</a></li><li><a href="' + H('tools/') + '">All tools</a></li><li><a href="' + H('features/') + '">Features</a></li><li><a href="' + H('about/') + '">About us</a></li></ul></div>' +
         '<div class="footer-col"><h4>Help &amp; Legal</h4><ul><li><a href="' + H('faq/') + '">FAQ</a></li><li><a href="' + H('contact/') + '">Contact</a></li><li><a href="' + H('security/') + '">Security</a></li><li><a href="' + H('privacy/') + '">Privacy Policy</a></li><li><a href="' + H('terms/') + '">Terms of Service</a></li></ul></div>' +
         '<div class="footer-col"><h4>Connect With Us</h4><ul>' +
         '<li><a href="https://fb.pdfify.online" target="_blank" rel="noopener"><i class="fa-brands fa-facebook" style="color:#1877f2;"></i> Facebook Page</a></li>' +
@@ -300,11 +300,49 @@ footer { background: var(--dark-navy); color: #ffffff; padding: 25px 15px; margi
     <a href="/" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
     <div class="tool-header-icon"><i class="fa-solid fa-envelope"></i></div>
     <h1>Contact Us</h1>
-    <p class="desc">Contact PDFify for questions, feedback or business enquiries.</p>
+    <p class="desc">Contact PDFify for questions and feedback.</p>
     <div class="doc">
-<p>We read every message. Write to us about a problem with a tool, an idea, or a business enquiry.</p><p><b>Email:</b> <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a><br><b>Address:</b> Al Amarat Al Mahaj 119, Muscat, Oman</p><h2>Send a message</h2><div class="tl-options" style="max-width:none"><label for="c-name">Your name</label><input type="text" id="c-name"><label for="c-email">Your email</label><input type="text" id="c-email"><label for="c-msg">Message</label><textarea id="c-msg" rows="6"></textarea><div class="hint">Clicking Send opens your email app with the message ready to send.</div></div><div style="text-align:center"><button type="button" class="btn-primary" id="c-send">Send message</button></div><div class="msg" id="c-note"></div>
+<p>We read every message. Write to us about a problem with a tool or an idea.</p><p><b>Email:</b> <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a><br><b>Address:</b> Al Amarat Al Mahaj 119, Muscat, Oman</p><h2>Send a message</h2>
+<form id="c-form" class="tl-options" style="max-width:none" novalidate>
+<input type="hidden" name="access_key" id="c-key" value="d3c0cdd5-beb1-42dd-b626-24c1ce017649">
+<input type="hidden" name="subject" value="New message from PDFify website">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<label for="c-name">Your name</label><input type="text" id="c-name" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;background:#fff" name="name" maxlength="100" required>
+<label for="c-email">Your email</label><input type="email" id="c-email" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;background:#fff" name="email" maxlength="150" required>
+<label for="c-topic">Topic</label><select id="c-topic" name="topic"><option>General question</option><option>A tool is not working</option><option>Account or login</option><option>Other question</option><option>Feedback or idea</option><option>Other</option></select>
+<label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="6" maxlength="3000" required></textarea>
+<div style="text-align:center"><button type="submit" class="btn-primary" id="c-send">Send message</button></div>
+</form>
+<div class="msg" id="c-note"></div>
     </div>
 </div>
-<script>document.getElementById("c-send").onclick=function(){var n=document.getElementById("c-name").value.trim(),e=document.getElementById("c-email").value.trim(),m=document.getElementById("c-msg").value.trim(),note=document.getElementById("c-note");if(!m){note.textContent="Please write a message first.";note.className="msg error";return;}var body=m+"\n\n-- "+n+(e?" ("+e+")":"");location.href="mailto:pdfify963@gmail.com?subject="+encodeURIComponent("PDFify website message")+"&body="+encodeURIComponent(body);note.textContent="Your email app should open now.";note.className="msg ok";};</script>
+<script>
+(function(){
+  var form=document.getElementById("c-form"), note=document.getElementById("c-note"), btn=document.getElementById("c-send");
+  function show(t,type){note.textContent=t;note.className="msg "+type;}
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var key=document.getElementById("c-key").value;
+    var msg=document.getElementById("c-msg").value.trim();
+    if(!msg){show("Please write a message first.","error");return;}
+    if(!form.checkValidity()){show("Please fill in your name and a valid email.","error");return;}
+    if(key.indexOf("PASTE_")===0){
+      var n=document.getElementById("c-name").value.trim(),em=document.getElementById("c-email").value.trim(),tp=document.getElementById("c-topic").value;
+      location.href="mailto:pdfify963@gmail.com?subject="+encodeURIComponent("PDFify website: "+tp)+"&body="+encodeURIComponent(msg+"\n\n-- "+n+" ("+em+")");
+      show("Your email app should open now.","ok");return;
+    }
+    btn.disabled=true; show("Sending...","info");
+    var fd=new FormData(form);
+    fetch("https://api.web3forms.com/submit",{method:"POST",body:fd,headers:{Accept:"application/json"}})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d.success){form.reset();show("Thank you! Your message was sent. We will reply soon.","ok");}
+        else{show(d.message||"Could not send. Please try again.","error");}
+      })
+      .catch(function(){show("Could not send right now. Please check your connection and try again.","error");})
+      .finally(function(){btn.disabled=false;});
+  });
+})();
+</script>
 </body>
 </html>
