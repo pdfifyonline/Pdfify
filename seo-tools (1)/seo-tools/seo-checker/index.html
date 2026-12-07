@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDFify SEO Check | Free SEO and WiFi Tools</title>
+    <meta name="description" content="Check your page title, meta description, headings, image alt text and keyword density. Free, in your browser.">
+    <meta name="author" content="Muhammad Kamran">
+    <meta name="pdfify-build" content="20261116">
+
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://pdfify.online/text-to-document/">
+    <meta name="google-site-verification" content="f7a075e9edc2152b">
+    <meta name="theme-color" content="#e5322d">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C3QDB80S0X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-C3QDB80S0X');
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+:root {
+    --primary-red: #e5322d;
+    --primary-hover: #c8231f;
+    --dark-navy: #1f2430;
+    --light-bg: #f8f9fa;
+    --border-color: #e2e8f0;
+    --card-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body { background-color: var(--light-bg); color: #333333; display: flex; flex-direction: column; min-height: 100vh; }
+
+header { background: #ffffff; border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 1000; }
+.nav-container { max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; }
+.header-left { display: flex; align-items: center; gap: 12px; }
+.nav-toggle-btn { background: none; border: none; font-size: 18px; color: var(--dark-navy); cursor: pointer; padding: 5px; }
+.logo { font-size: 20px; font-weight: 800; color: var(--dark-navy); text-decoration: none; display: flex; align-items: center; gap: 5px; }
+.logo i, .logo span { color: var(--primary-red); }
+.header-right { display: flex; align-items: center; gap: 10px; }
+.btn-share { background: var(--primary-red); color: #fff; border: none; padding: 6px 14px; border-radius: 16px; font-size: 13px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+.btn-login { color: var(--dark-navy); text-decoration: none; font-size: 13px; font-weight: 700; padding: 6px 10px; }
+
+.drawer-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4); z-index: 1050; opacity: 0; visibility: hidden; transition: all 0.2s ease; }
+.drawer-overlay.active { opacity: 1; visibility: visible; }
+.drawer { position: fixed; top: 0; width: 290px; height: 100%; background: #ffffff; z-index: 1100; transition: transform 0.2s ease; overflow-y: auto; padding: 20px; box-shadow: 2px 0 10px rgba(0,0,0,0.1); }
+.left-drawer { left: 0; transform: translateX(-100%); }
+.left-drawer.active { transform: translateX(0); }
+.drawer-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border-color); }
+.drawer-section { margin-bottom: 18px; }
+.drawer-section h5 { font-size: 11px; text-transform: uppercase; color: #a0aec0; margin-bottom: 6px; font-weight: 700; }
+.drawer-section ul { list-style: none; }
+.drawer-section ul li a { display: flex; align-items: center; gap: 10px; padding: 7px 0; color: var(--dark-navy); text-decoration: none; font-size: 13px; font-weight: 600; }
+.drawer-section ul li a:hover { color: var(--primary-red); }
+.drawer-section ul li a i { color: var(--primary-red); width: 16px; text-align: center; }
+.drawer-auth { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+.drawer-auth a, .drawer-auth button { display: block; text-align: center; padding: 10px; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; cursor: pointer; border: 1px solid var(--primary-red); }
+.drawer-auth .a-login { color: var(--primary-red); background: #fff; }
+.drawer-auth .a-signup { color: #fff; background: var(--primary-red); }
+
+.main-container { max-width: 900px; margin: 30px auto; padding: 25px; flex: 1; width: calc(100% - 24px); background: #ffffff; border-radius: 8px; box-shadow: var(--card-shadow); border: 1px solid var(--border-color); text-align: center; }
+.main-container.wide { max-width: 1100px; }
+.back-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--dark-navy); color: #ffffff; padding: 8px 16px; border-radius: 14px; font-size: 13px; font-weight: 700; text-decoration: none; margin-bottom: 20px; transition: background 0.2s; }
+.back-btn:hover { background: var(--primary-red); }
+.tool-header-icon { font-size: 40px; color: var(--primary-red); margin-bottom: 12px; }
+h1 { font-size: 22px; color: var(--dark-navy); margin-bottom: 10px; font-weight: 800; }
+h2 { font-size: 17px; color: var(--dark-navy); margin: 22px 0 8px; }
+p.desc { color: #666; font-size: 13px; max-width: 640px; margin: 0 auto 25px; line-height: 1.5; }
+.btn-primary { background: var(--primary-red); color: #ffffff; padding: 12px 28px; font-size: 15px; font-weight: 700; border: none; border-radius: 6px; cursor: pointer; margin-top: 15px; display: inline-block; text-decoration: none; transition: background 0.2s; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn-light { background: #f1f5f9; color: var(--dark-navy); padding: 9px 18px; font-size: 13px; font-weight: 700; border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; display: inline-block; text-decoration: none; }
+.btn-light:hover { background: #e2e8f0; }
+
+footer { background: var(--dark-navy); color: #ffffff; padding: 25px 15px; margin-top: 40px; }
+.footer-container { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 20px; text-align: left; }
+.footer-col h4 { font-size: 12px; margin-bottom: 10px; text-transform: uppercase; font-weight: 700; color: #fff; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 6px; }
+.footer-col a, .footer-col p { color: #a0aec0; text-decoration: none; font-size: 12px; line-height: 1.5; }
+.footer-col a:hover { color: #fff; }
+.footer-bottom { max-width: 1240px; margin: 15px auto 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 11px; color: #a0aec0; }
+
+/* messages */
+.msg { display: none; font-size: 13px; font-weight: 600; padding: 10px 12px; border-radius: 8px; margin: 14px auto 0; max-width: 560px; text-align: left; }
+.msg.error { display: block; background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+.msg.ok { display: block; background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+.msg.info { display: block; background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+
+/* tool UI */
+.tl-drop { border: 2px dashed #cbd5e1; border-radius: 8px; padding: 35px 20px; background: #f8fafc; max-width: 520px; margin: 0 auto; cursor: pointer; text-align: center; transition: all 0.2s; }
+.tl-drop:hover, .tl-drop.over { background: #f1f5f9; border-color: var(--primary-red); }
+.tl-drop i { font-size: 40px; color: var(--primary-red); }
+.tl-drop b { display: block; margin-top: 10px; color: var(--dark-navy); font-size: 14px; }
+.tl-drop small { display: block; margin-top: 4px; color: #888; font-size: 12px; }
+.tl-files { list-style: none; max-width: 520px; margin: 14px auto 0; text-align: left; }
+.tl-files li { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 6px; background: #fff; font-size: 13px; }
+.tl-files .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; color: var(--dark-navy); }
+.tl-files .sz { color: #888; font-size: 12px; white-space: nowrap; }
+.tl-files button { background: #f1f5f9; border: 1px solid var(--border-color); border-radius: 4px; width: 26px; height: 26px; cursor: pointer; color: var(--dark-navy); }
+.tl-files button:hover { background: #e2e8f0; }
+.tl-files button.rm:hover { background: #fee2e2; color: #b91c1c; }
+.tl-options { max-width: 520px; margin: 16px auto 0; text-align: left; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px; }
+.tl-options label { display: block; font-size: 13px; font-weight: 600; color: var(--dark-navy); margin: 10px 0 4px; }
+.tl-options label:first-child { margin-top: 0; }
+.tl-options input[type=text], .tl-options input[type=number], .tl-options input[type=password], .tl-options select, .tl-options textarea { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; background: #fff; }
+.tl-options input[type=color] { width: 48px; height: 32px; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px; background: #fff; }
+.tl-options .row { display: flex; gap: 10px; }
+.tl-options .row > div { flex: 1; }
+.tl-options .chk { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.tl-options .hint { font-size: 12px; color: #777; margin-top: 4px; font-weight: 400; }
+.tl-progress { margin: 14px auto 0; max-width: 520px; font-size: 13px; font-weight: 600; color: #1e40af; display: none; }
+.tl-progress .bar { height: 6px; background: #dbeafe; border-radius: 3px; overflow: hidden; margin-top: 6px; }
+.tl-progress .bar i { display: block; height: 100%; width: 0; background: var(--primary-red); transition: width 0.15s; }
+.tl-results { max-width: 520px; margin: 16px auto 0; text-align: left; }
+.tl-results .res { display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 8px; margin-bottom: 8px; }
+.tl-results .res div { flex: 1; min-width: 0; font-size: 13px; font-weight: 600; color: #166534; word-break: break-all; }
+.tl-results .res small { display: block; font-weight: 400; color: #4d7c5f; margin-top: 2px; }
+.howto { text-align: left; max-width: 640px; margin: 30px auto 0; padding-top: 18px; border-top: 1px solid var(--border-color); }
+.howto ol { margin: 6px 0 0 18px; font-size: 13px; color: #555; line-height: 1.8; }
+.howto p { font-size: 13px; color: #555; line-height: 1.7; margin-top: 8px; }
+.grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; text-align: left; margin-top: 10px; }
+.grid-cards a { display: flex; gap: 12px; align-items: flex-start; padding: 14px; background: #fff; border: 1px solid var(--border-color); border-radius: 8px; text-decoration: none; color: var(--dark-navy); transition: all 0.15s; }
+.grid-cards a:hover { border-color: var(--primary-red); box-shadow: 0 2px 8px rgba(229,50,45,0.12); }
+.grid-cards a i { color: var(--primary-red); font-size: 22px; margin-top: 2px; }
+.grid-cards a b { display: block; font-size: 14px; }
+.grid-cards a span { display: block; font-size: 12px; color: #777; margin-top: 2px; line-height: 1.4; }
+.doc { text-align: left; max-width: 720px; margin: 0 auto; }
+.doc h2 { margin-top: 26px; }
+.doc p, .doc li { font-size: 14px; color: #444; line-height: 1.75; margin-top: 8px; }
+.doc ul, .doc ol { margin-left: 20px; }
+.doc a { color: var(--primary-red); font-weight: 600; text-decoration: none; }
+.faq details { border: 1px solid var(--border-color); border-radius: 8px; padding: 12px 14px; margin-top: 10px; background: #fff; }
+.faq summary { font-weight: 700; font-size: 14px; color: var(--dark-navy); cursor: pointer; }
+.faq details p { margin-top: 8px; }
+
+/* organize grid */
+.pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; margin: 16px auto 0; text-align: center; }
+.pg-item { border: 1px solid var(--border-color); border-radius: 8px; padding: 8px; background: #fff; }
+.pg-item canvas { max-width: 100%; height: auto; border: 1px solid #eee; transition: transform 0.2s; }
+.pg-item .ctl { display: flex; justify-content: center; gap: 4px; margin-top: 6px; }
+.pg-item .ctl button { background: #f1f5f9; border: 1px solid var(--border-color); border-radius: 4px; width: 28px; height: 26px; cursor: pointer; }
+.pg-item .ctl button:hover { background: #e2e8f0; }
+.pg-item .num { font-size: 11px; color: #777; margin-top: 4px; }
+
+/* page editor */
+.ed-bar { position: sticky; top: 56px; z-index: 50; background: #fff; border: 1px solid var(--border-color); border-radius: 8px; padding: 8px; margin: 0 auto 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
+.ed-bar button { background: #f1f5f9; border: 1px solid var(--border-color); border-radius: 6px; padding: 7px 12px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--dark-navy); display: inline-flex; align-items: center; gap: 6px; }
+.ed-bar button.on { background: var(--primary-red); color: #fff; border-color: var(--primary-red); }
+.ed-bar input[type=number] { width: 58px; padding: 6px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.ed-bar input[type=color] { width: 34px; height: 30px; border: 1px solid #cbd5e1; border-radius: 6px; padding: 1px; background: #fff; }
+.ed-hint { font-size: 12px; color: #666; margin-bottom: 10px; }
+.ed-pages { display: flex; flex-direction: column; align-items: center; gap: 14px; background: #e9edf2; padding: 14px 6px; border-radius: 8px; overflow-x: auto; }
+.ed-page { position: relative; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.15); flex-shrink: 0; touch-action: pan-y; }
+.ed-page canvas { display: block; width: 100%; height: 100%; }
+.ed-over { position: absolute; inset: 0; }
+.ed-over.tool { cursor: crosshair; touch-action: none; }
+.ed-obj { position: absolute; }
+.ed-obj.sel { outline: 1.5px dashed #2563eb; }
+.ed-obj .del { display: none; position: absolute; top: -12px; right: -12px; width: 22px; height: 22px; border-radius: 50%; background: #dc2626; color: #fff; border: none; cursor: pointer; font-size: 12px; line-height: 22px; text-align: center; z-index: 5; }
+.ed-obj .rs { display: none; position: absolute; right: -7px; bottom: -7px; width: 14px; height: 14px; background: #2563eb; border-radius: 3px; cursor: nwse-resize; z-index: 5; touch-action: none; }
+.ed-obj.sel .del, .ed-obj.sel .rs { display: block; }
+.ed-obj.txt { white-space: pre; outline: 1px dashed rgba(37,99,235,0.5); min-width: 20px; padding: 0 2px; cursor: move; line-height: 1.15; }
+.ed-obj.img img { width: 100%; height: 100%; display: block; pointer-events: none; }
+.ed-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 3000; display: none; align-items: center; justify-content: center; padding: 14px; }
+.ed-modal.open { display: flex; }
+.ed-modal .box { background: #fff; border-radius: 10px; padding: 16px; width: 100%; max-width: 460px; text-align: left; }
+.ed-modal canvas { width: 100%; height: 180px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; touch-action: none; cursor: crosshair; }
+.ed-modal input[type=text] { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 22px; font-family: "Brush Script MT", "Segoe Script", cursive; }
+.ed-modal .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.ed-modal .tabs button { flex: 1; }
+
+@media (max-width: 640px) { .main-container { padding: 16px; } }
+
+.tl-options.wide { max-width: 100%; }
+
+/* forms */
+.form-box { max-width: 380px; margin: 0 auto; text-align: left; }
+.social-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px; margin-bottom: 10px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--dark-navy); cursor: pointer; }
+.social-btn:hover { background: #f8fafc; }
+.divider { text-align: center; font-size: 12px; color: #888; margin: 14px 0; }
+.form-box label { display: block; font-size: 13px; font-weight: 600; color: var(--dark-navy); margin-bottom: 5px; }
+.form-box input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; margin-bottom: 14px; }
+.form-box input:focus { outline: 2px solid rgba(229,50,45,0.35); border-color: var(--primary-red); }
+.form-box .btn-primary { width: 100%; margin-top: 4px; }
+.form-box .msg { max-width: none; margin: 0 0 14px; }
+.alt-line { font-size: 13px; color: #555; margin-top: 14px; text-align: center; }
+.alt-line a, .legal a, .small-link { color: var(--primary-red); text-decoration: none; font-weight: 600; font-size: 13px; }
+.legal { font-size: 12px; color: #777; margin-top: 10px; line-height: 1.5; text-align: center; }
+@media (max-width: 420px) { .btn-login { display: none; } }
+
+/* account page */
+.acc { max-width: 560px; margin: 0 auto; text-align: left; }
+.acc h2 { margin: 24px 0 8px; padding-top: 16px; border-top: 1px solid var(--border-color); }
+.acc h2:first-of-type { border-top: none; padding-top: 0; }
+.acc .who { font-size: 15px; font-weight: 700; color: var(--dark-navy); }
+.acc .since { font-size: 12px; color: #777; margin: 2px 0 10px; }
+.acc form label { display: block; font-size: 13px; font-weight: 600; color: var(--dark-navy); margin: 10px 0 4px; }
+.acc form input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+.acc form .btn-primary { margin-top: 12px; }
+.acc ul.keys { list-style: none; margin-top: 8px; }
+.acc ul.keys li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 8px; background: #fff; }
+.acc ul.keys li div { min-width: 0; }
+.acc ul.keys b { display: block; font-size: 14px; color: var(--dark-navy); }
+.acc ul.keys code { display: block; font-size: 12px; color: #555; word-break: break-all; margin: 2px 0; }
+.acc ul.keys small { color: #888; font-size: 11px; }
+.acc ul.keys .key-empty { color: #777; font-size: 13px; justify-content: center; }
+.newkey { display: none; border: 1px solid #fde68a; background: #fffbeb; border-radius: 8px; padding: 12px; margin-top: 12px; font-size: 13px; color: #78350f; }
+.newkey code { display: block; background: #fff; border: 1px solid #fde68a; border-radius: 6px; padding: 8px; margin: 6px 0; word-break: break-all; color: #111; font-size: 12px; }
+
+    </style>
+<style>
+.pf-area{width:100%;min-height:200px;font-family:Consolas,Menlo,monospace;font-size:14px;padding:12px;border:1px solid #d9dde3;border-radius:10px;box-sizing:border-box;background:#fff;color:#1d1f23}
+.pf-input{width:100%;padding:12px;border:1px solid #d9dde3;border-radius:10px;font-size:15px;box-sizing:border-box;margin:6px 0}
+.pf-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.pf-btn{padding:10px 16px;border-radius:8px;border:1px solid #e5322d;background:#e5322d;color:#fff;font-weight:700;cursor:pointer;font-size:14px}
+.pf-btn.alt{background:#fff;color:#e5322d}
+.pf-out{width:100%;min-height:120px;border:1px solid #d9dde3;border-radius:10px;padding:12px;background:#fbfbfc;font-family:Consolas,Menlo,monospace;font-size:13px;white-space:pre-wrap;box-sizing:border-box}
+.pf-msg{margin:10px 0;font-size:14px}.pf-msg.ok{color:#127a3b}.pf-msg.error{color:#b42318}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.pf-stat{border:1px solid #e3e6ea;border-radius:10px;padding:14px;text-align:center;background:#fff}
+.pf-stat b{display:block;font-size:22px;color:#e5322d;word-break:break-word}
+.pf-card{border:1px solid #e3e6ea;border-radius:12px;padding:18px;margin:16px 0;background:#fff}
+.pf-card h2{margin:0 0 8px;font-size:19px}
+.pf-card p.small{font-size:13px;color:#6b717a;margin:4px 0 10px}
+.pf-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;margin:3px 4px 3px 0}
+.pf-ok{background:#e7f6ec;color:#127a3b}.pf-bad{background:#fdecea;color:#b42318}.pf-warn{background:#fff6e0;color:#8a5a00}
+#qr-box{margin-top:12px;min-height:40px}
+</style>
+<style>.pf-card{text-align:left}.pf-card ol,.pf-card ul{font-size:14px;line-height:1.7}.pf-card .small{text-align:left}#seo-checker .pf-card:first-of-type{text-align:left}</style>
+</head>
+<body>
+<script>
+/* PDFify shared layout: header, menu, share button and footer for every page.
+   Edit this file once and every page updates. */
+(function () {
+    'use strict';
+    var D = {"groups": [{"name": "Organize PDF", "tools": [{"slug": "merge-pdf", "name": "Merge PDF", "icon": "fa-object-group"}, {"slug": "split-pdf", "name": "Split PDF", "icon": "fa-scissors"}, {"slug": "remove-pages", "name": "Remove Pages", "icon": "fa-trash-can"}, {"slug": "extract-pages", "name": "Extract Pages", "icon": "fa-file-export"}, {"slug": "organize-pdf", "name": "Organize PDF", "icon": "fa-table-cells-large"}]}, {"name": "Optimize PDF", "tools": [{"slug": "compress-pdf", "name": "Compress PDF", "icon": "fa-compress"}, {"slug": "repair-pdf", "name": "Repair PDF", "icon": "fa-wrench"}, {"slug": "scan-pdf", "name": "Scan to PDF", "icon": "fa-camera"}, {"slug": "ocr-pdf", "name": "OCR PDF", "icon": "fa-eye"}]}, {"name": "Convert to PDF", "tools": [{"slug": "jpg-to-pdf", "name": "JPG to PDF", "icon": "fa-image"}, {"slug": "png-to-pdf", "name": "PNG to PDF", "icon": "fa-file-image"}, {"slug": "word-to-pdf", "name": "WORD to PDF", "icon": "fa-file-word"}, {"slug": "html-to-pdf", "name": "HTML to PDF", "icon": "fa-code"}, {"slug": "text-to-document", "name": "Text to Document", "icon": "fa-file-lines"}, {"slug": "excel-to-pdf", "name": "EXCEL to PDF", "icon": "fa-file-excel"}, {"slug": "powerpoint-to-pdf", "name": "POWERPOINT to PDF", "icon": "fa-file-powerpoint"}]}, {"name": "Convert from PDF", "tools": [{"slug": "pdf-to-word", "name": "PDF to WORD", "icon": "fa-file-word"}, {"slug": "pdf-to-jpg", "name": "PDF to JPG", "icon": "fa-file-image"}, {"slug": "pdf-to-png", "name": "PDF to PNG", "icon": "fa-images"}, {"slug": "pdf-to-powerpoint", "name": "PDF to POWERPOINT", "icon": "fa-file-powerpoint"}, {"slug": "pdf-to-pdfa", "name": "PDF to PDF/A", "icon": "fa-box-archive"}, {"slug": "pdf-to-excel", "name": "PDF to EXCEL", "icon": "fa-file-excel"}, {"slug": "pdf-to-text", "name": "Copy PDF Text", "icon": "fa-copy"}, {"slug": "pdf-to-markdown", "name": "PDF to Markdown", "icon": "fa-hashtag"}]}, {"name": "Edit & Security", "tools": [{"slug": "edit-pdf", "name": "Edit PDF", "icon": "fa-pen-to-square"}, {"slug": "rotate-pdf", "name": "Rotate PDF", "icon": "fa-rotate"}, {"slug": "crop-pdf", "name": "Crop PDF", "icon": "fa-crop-simple"}, {"slug": "add-page-numbers", "name": "Add Page Numbers", "icon": "fa-list-ol"}, {"slug": "watermark-pdf", "name": "Watermark PDF", "icon": "fa-droplet"}, {"slug": "sign-pdf", "name": "Sign PDF", "icon": "fa-signature"}, {"slug": "redact-pdf", "name": "Redact PDF", "icon": "fa-user-secret"}, {"slug": "unlock-pdf", "name": "Unlock PDF", "icon": "fa-unlock"}, {"slug": "pro-pdf-edit", "name": "Pro PDF Edit", "icon": "fa-pen-ruler"}, {"slug": "protect-pdf", "name": "Protect PDF", "icon": "fa-lock"}, {"slug": "compare-pdf", "name": "Compare PDF", "icon": "fa-code-compare"}, {"slug": "fill-pdf-form", "name": "PDF Forms", "icon": "fa-file-pen"}, {"slug": "summarize-pdf", "name": "Summarize PDF", "icon": "fa-list-check"}, {"slug": "pdf-editor-direct", "name": "Direct PDF Editor", "icon": "fa-pen-to-square"}]}, {"name": "Developer & Documents", "tools": [{"slug": "html-editor", "name": "HTML Editor", "icon": "fa-code"}, {"slug": "markdown-editor", "name": "Markdown Editor", "icon": "fa-hashtag"}, {"slug": "xml-tools", "name": "XML Formatter", "icon": "fa-file-code"}, {"slug": "json-tools", "name": "JSON Formatter", "icon": "fa-brackets-curly"}, {"slug": "word-counter", "name": "Word Counter", "icon": "fa-spell-check"}]}], "products": [["pdfify-image", "PDFify Image", "fa-image"]], "company": [["features", "Features", "fa-star"], ["security", "Security", "fa-shield-halved"], ["about", "About us", "fa-circle-info"], ["faq", "FAQ", "fa-circle-question"], ["contact", "Contact", "fa-envelope"]], "email": "pdfify963@gmail.com", "address": "Al Amarat Al Mahaj 119, Muscat, Oman"};
+    var ROOT = '/';
+    var loggedIn = false;
+    function H(p) { return ROOT + p; }
+    function li(slug, name, icon) { return '<li><a href="' + H(slug + '/') + '"><i class="fa-solid ' + icon + '"></i> ' + name + '</a></li>'; }
+
+    var tools = D.groups.map(function (g) {
+        return '<div class="drawer-section"><h5>' + g.name + '</h5><ul>' + g.tools.map(function (t) { return li(t.slug, t.name, t.icon); }).join('') + '</ul></div>';
+    }).join('');
+    var products = '<div class="drawer-section"><h5>Products</h5><ul>' + D.products.map(function (p) { return li(p[0], p[1], p[2]); }).join('') + '</ul></div>';
+    var company = '<div class="drawer-section"><h5>Company</h5><ul>' + D.company.map(function (p) { return li(p[0], p[1], p[2]); }).join('') + '</ul></div>';
+
+    var logo = '<a href="' + H('') + '" class="logo"><span>PDFify</span><i class="fa-solid fa-heart"></i></a>';
+    var header =
+        '<header><div class="nav-container"><div class="header-left">' +
+        '<button class="nav-toggle-btn" onclick="toggleLeftDrawer()" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>' + logo +
+        '</div><div class="header-right">' + '' +
+        '<button class="btn-share" onclick="shareWebsite()"><i class="fa-solid fa-share-nodes"></i> Share</button></div></div></header>' +
+        '<div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawers()"></div>' +
+        '<div class="drawer left-drawer" id="left-drawer"><div class="drawer-header">' + logo +
+        '<i class="fa-solid fa-xmark" onclick="toggleLeftDrawer()" style="cursor:pointer;"></i></div>' +
+        tools + products + company +
+        '<div class="drawer-section"><h5>Legal</h5><ul>' + li('privacy', 'Privacy Policy', 'fa-user-shield') + li('terms', 'Terms of Service', 'fa-file-contract') + '</ul></div>' +
+        '<div class="drawer-auth">' + '' +
+        '<button type="button" class="a-login" onclick="installFromMenu()"><i class="fa-solid fa-download"></i> Install App</button></div></div>';
+
+    var footer =
+        '<footer><div class="footer-container">' +
+        '<div class="footer-col"><h4>PDFify</h4><ul><li><a href="' + H('') + '">Home</a></li><li><a href="' + H('tools/') + '">All tools</a></li><li><a href="' + H('features/') + '">Features</a></li><li><a href="' + H('about/') + '">About us</a></li></ul></div>' +
+        '<div class="footer-col"><h4>Help &amp; Legal</h4><ul><li><a href="' + H('faq/') + '">FAQ</a></li><li><a href="' + H('contact/') + '">Contact</a></li><li><a href="' + H('security/') + '">Security</a></li><li><a href="' + H('privacy/') + '">Privacy Policy</a></li><li><a href="' + H('terms/') + '">Terms of Service</a></li></ul></div>' +
+        '<div class="footer-col"><h4>Connect With Us</h4><ul>' +
+        '<li><a href="https://fb.pdfify.online" target="_blank" rel="noopener"><i class="fa-brands fa-facebook" style="color:#1877f2;"></i> Facebook Page</a></li>' +
+        '<li><a href="https://insta.pdfify.online" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" style="color:#e4405f;"></i> Instagram</a></li>' +
+        '<li><a href="https://www.youtube.com/@pdfify.online" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" style="color:#ff0000;"></i> YouTube Channel</a></li></ul></div>' +
+        '<div class="footer-col"><h4>Contact Info</h4><p><i class="fa-solid fa-location-dot"></i> ' + D.address + '</p>' +
+        '<p style="margin-top:6px;"><i class="fa-solid fa-envelope"></i> <a href="mailto:' + D.email + '">' + D.email + '</a></p></div></div>' +
+        '<div class="footer-bottom"><p>&copy; 2026 PDFify.online - All Rights Reserved.</p><p>Powered by PDFify Engine</p></div></footer>';
+
+    document.body.insertAdjacentHTML('afterbegin', header);
+
+    window.toggleLeftDrawer = function () {
+        document.getElementById('left-drawer').classList.toggle('active');
+        document.getElementById('drawer-overlay').classList.toggle('active');
+    };
+    window.closeDrawers = function () {
+        document.getElementById('left-drawer').classList.remove('active');
+        document.getElementById('drawer-overlay').classList.remove('active');
+    };
+    window.shareWebsite = function () {
+        var url = (location.protocol === 'http:' || location.protocol === 'https:') ? location.origin + location.pathname.replace(/index\.html$/, '') : 'https://pdfify.online/';
+        if (navigator.share) {
+            navigator.share({ title: document.title, text: 'Free online PDF tools - PDFify:', url: url }).catch(function () {});
+        } else if (navigator.clipboard) {
+            navigator.clipboard.writeText(url).then(function () { alert('Link copied: ' + url); }, function () { alert('Copy this link: ' + url); });
+        } else { alert('Copy this link: ' + url); }
+    };
+    var deferred = null;
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; });
+    window.installFromMenu = function () {
+        if (deferred) { window.closeDrawers(); deferred.prompt(); deferred = null; }
+        else { location.href = H('desktop-app/'); }
+    };
+    window.__pdfifyInstallPrompt = function () { var d = deferred; deferred = null; return d; };
+    window.__pdfifyHasPrompt = function () { return !!deferred; };
+
+    document.addEventListener('DOMContentLoaded', function () {
+        document.body.insertAdjacentHTML('beforeend', footer);
+    });
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+    }
+})();
+
+</script>
+<div class="main-container">
+<a href="/" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+<div class="tool-header-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+<h1>PDFify SEO Check</h1><p class="desc">Check the basics of your web page and text in one place.</p>
+<div id="tool-root" data-tool="seo-checker">
+
+<div class="pf-card"><h2>Page Title and Meta Check</h2><p class="small">Paste your page HTML. We check the title, meta description, and canonical tag.</p>
+<textarea id="seo-html" class="pf-area" placeholder="Paste your page HTML here (view source, then copy)"></textarea>
+<div class="pf-row"><button class="pf-btn" id="seo-run">Check page</button></div>
+<div id="seo-out"></div></div>
+<div class="pf-card"><h2>Keyword Density</h2><p class="small">See which words repeat most in your text.</p>
+<textarea id="kw-text" class="pf-area" placeholder="Paste your article text here"></textarea>
+<div class="pf-row"><button class="pf-btn" id="kw-run">Check keywords</button></div>
+<div id="kw-out"></div></div>
+
+<div class="pf-card"><h2>Meta Tag Generator</h2><p class="small">Fill in your details and copy the ready HTML tags for your page head.</p>
+<input id="mt-title" class="pf-input" placeholder="Page title (30 to 60 characters)">
+<textarea id="mt-desc" class="pf-area" style="min-height:80px" placeholder="Meta description (70 to 160 characters)"></textarea>
+<input id="mt-url" class="pf-input" placeholder="Page URL, for example https://example.com/page">
+<div class="pf-row"><button class="pf-btn" id="mt-make">Generate tags</button><button class="pf-btn alt" id="mt-copy">Copy</button></div>
+<textarea id="mt-out" class="pf-out" readonly></textarea></div>
+<div class="pf-card"><h2>Google Search Preview</h2><p class="small">See roughly how your title and description look in Google results.</p>
+<input id="sp-title" class="pf-input" placeholder="Title">
+<textarea id="sp-desc" class="pf-area" style="min-height:70px" placeholder="Description"></textarea>
+<input id="sp-url" class="pf-input" placeholder="https://example.com/page">
+<div id="sp-out" style="border:1px solid #e3e6ea;border-radius:10px;padding:14px;background:#fff;margin-top:10px"></div></div>
+<div class="pf-card"><h2>Link Checker</h2><p class="small">Paste HTML to list its links and find empty or broken-looking ones.</p>
+<textarea id="lk-html" class="pf-area" placeholder="Paste your page HTML here"></textarea>
+<div class="pf-row"><button class="pf-btn" id="lk-run">Check links</button></div><div id="lk-out"></div></div>
+<div class="pf-card"><h2>Heading Outline</h2><p class="small">Check the order of your H1 to H6 headings. Good structure helps readers and search engines.</p>
+<textarea id="ho-html" class="pf-area" placeholder="Paste your page HTML here"></textarea>
+<div class="pf-row"><button class="pf-btn" id="ho-run">Show outline</button></div><div id="ho-out"></div></div>
+<div class="pf-card"><h2>URL Slug Generator</h2><p class="small">Turn a title into a short, clean web address part.</p>
+<input id="sl-in" class="pf-input" placeholder="Example: Best Tips for Better SEO in 2026!">
+<div class="pf-row"><button class="pf-btn" id="sl-copy">Copy slug</button></div>
+<div id="sl-out" class="pf-out" style="min-height:0;font-family:inherit"></div></div>
+
+<div class="pf-card" id="all-seo"><h2>All SEO Check Tools <span class="small">(61)</span></h2><p class="small">27 tools work now by pasting your page HTML into the Full Audit above. The other 34 need to visit your live website from our server, and they will be added with a Cloudflare Worker.</p><input id="seo-filter" class="pf-input" placeholder="Search tools, for example: image, speed, meta"><div class="pf-grid" id="seo-grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="seo-card pf-card" data-name="meta title test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Meta Title Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks title length and presence.</p><button class="pf-btn alt seo-open" type="button" data-name="Meta Title Test">Open</button></div><div class="seo-card pf-card" data-name="meta description test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Meta Description Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks description length and presence.</p><button class="pf-btn alt seo-open" type="button" data-name="Meta Description Test">Open</button></div><div class="seo-card pf-card" data-name="google search results preview test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Google Search Results Preview Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Shows how title and description look in Google.</p><button class="pf-btn alt seo-open" type="button" data-name="Google Search Results Preview Test">Open</button></div><div class="seo-card pf-card" data-name="social media meta tags test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Social Media Meta Tags Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks Open Graph and Twitter tags.</p><button class="pf-btn alt seo-open" type="button" data-name="Social Media Meta Tags Test">Open</button></div><div class="seo-card pf-card" data-name="most common keywords test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Most Common Keywords Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Lists the most used words on the page.</p><button class="pf-btn alt seo-open" type="button" data-name="Most Common Keywords Test">Open</button></div><div class="seo-card pf-card" data-name="keywords usage test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Keywords Usage Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks whether top keywords appear in title and description.</p><button class="pf-btn alt seo-open" type="button" data-name="Keywords Usage Test">Open</button></div><div class="seo-card pf-card" data-name="keywords cloud test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Keywords Cloud Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Shows top words as a cloud.</p><button class="pf-btn alt seo-open" type="button" data-name="Keywords Cloud Test">Open</button></div><div class="seo-card pf-card" data-name="related keywords test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Related Keywords Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Finds related search terms. Needs search data from our server.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="competitor domains test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Competitor Domains Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Compares with competitor sites. Needs live data.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="heading tags test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Heading Tags Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks H1 and H2 structure.</p><button class="pf-btn alt seo-open" type="button" data-name="Heading Tags Test">Open</button></div><div class="seo-card pf-card" data-name="robots.txt test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Robots.txt Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Reads your robots.txt file from the live site.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="sitemap test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Sitemap Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks your XML sitemap on the live site.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="image alt test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Image Alt Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds images without alt text.</p><button class="pf-btn alt seo-open" type="button" data-name="Image Alt Test">Open</button></div><div class="seo-card pf-card" data-name="responsive image test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Responsive Image Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks image width and height attributes.</p><button class="pf-btn alt seo-open" type="button" data-name="Responsive Image Test">Open</button></div><div class="seo-card pf-card" data-name="image aspect ratio test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Image Aspect Ratio Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks that images declare their size to avoid layout shift.</p><button class="pf-btn alt seo-open" type="button" data-name="Image Aspect Ratio Test">Open</button></div><div class="seo-card pf-card" data-name="deprecated html tags test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Deprecated HTML Tags Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds old tags like font and center.</p><button class="pf-btn alt seo-open" type="button" data-name="Deprecated HTML Tags Test">Open</button></div><div class="seo-card pf-card" data-name="google analytics test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Google Analytics Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Detects Google Analytics code.</p><button class="pf-btn alt seo-open" type="button" data-name="Google Analytics Test">Open</button></div><div class="seo-card pf-card" data-name="favicon test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Favicon Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks the favicon link tag.</p><button class="pf-btn alt seo-open" type="button" data-name="Favicon Test">Open</button></div><div class="seo-card pf-card" data-name="backlinks test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Backlinks Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Counts links from other websites. Needs backlink data.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="js error test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">JS Error Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Finds JavaScript errors on the live page.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="console errors test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Console Errors Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Lists browser console errors on the live page.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="charset declaration test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Charset Declaration Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks the page charset tag.</p><button class="pf-btn alt seo-open" type="button" data-name="Charset Declaration Test">Open</button></div><div class="seo-card pf-card" data-name="html page size test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">HTML Page Size Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks the size of the HTML.</p><button class="pf-btn alt seo-open" type="button" data-name="HTML Page Size Test">Open</button></div><div class="seo-card pf-card" data-name="dom size test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">DOM Size Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Counts page elements.</p><button class="pf-btn alt seo-open" type="button" data-name="DOM Size Test">Open</button></div><div class="seo-card pf-card" data-name="html compression/gzip test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">HTML Compression/GZIP Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks server compression. Needs live server check.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="site loading speed test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Site Loading Speed Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures page load time on the live site.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="js execution time test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">JS Execution Time Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures JavaScript run time on the live site.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="page objects test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Page Objects Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Counts files the live page loads.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="cdn usage test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">CDN Usage Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks if a CDN serves your files.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="modern image format test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Modern Image Format Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds JPG and PNG images that could be WebP or AVIF.</p><button class="pf-btn alt seo-open" type="button" data-name="Modern Image Format Test">Open</button></div><div class="seo-card pf-card" data-name="image metadata test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Image Metadata Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Reads image metadata from live files.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="image caching test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Image Caching Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks cache headers for images.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="javascript caching test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">JavaScript Caching Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks cache headers for JavaScript files.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="css caching test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">CSS Caching Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks cache headers for CSS files.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="javascript minification test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">JavaScript Minification Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks whether JavaScript files are minified.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="css minification test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">CSS Minification Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks whether CSS files are minified.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="render blocking resources test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Render Blocking Resources Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Finds files that delay the first display.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="url redirects test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">URL Redirects Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks redirect chains on the live URL.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="time to first byte test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Time To First Byte Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures server response time.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="first contentful paint test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">First Contentful Paint Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures when the first content appears.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="largest contentful paint test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Largest Contentful Paint Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures main content load time.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="cumulative layout shift test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Cumulative Layout Shift Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Measures layout movement while loading.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="url canonicalization test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">URL Canonicalization Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks www and non-www and trailing slash versions.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="ssl checker and https test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">SSL Checker and HTTPS Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks the SSL certificate and HTTPS.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="mixed content test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Mixed Content Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Finds HTTP files on HTTPS pages.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="http2 test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">HTTP2 Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks whether HTTP/2 is enabled.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="hsts test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">HSTS Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks the HSTS security header.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="plaintext emails test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Plaintext Emails Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds email addresses written in plain text.</p><button class="pf-btn alt seo-open" type="button" data-name="Plaintext Emails Test">Open</button></div><div class="seo-card pf-card" data-name="unsafe cross-origin links test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Unsafe Cross-Origin Links Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds new-tab links without noopener.</p><button class="pf-btn alt seo-open" type="button" data-name="Unsafe Cross-Origin Links Test">Open</button></div><div class="seo-card pf-card" data-name="meta viewport test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Meta Viewport Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks the mobile viewport tag.</p><button class="pf-btn alt seo-open" type="button" data-name="Meta Viewport Test">Open</button></div><div class="seo-card pf-card" data-name="media query responsive test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Media Query Responsive Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks responsive CSS media queries.</p><button class="pf-btn alt seo-open" type="button" data-name="Media Query Responsive Test">Open</button></div><div class="seo-card pf-card" data-name="mobile snapshot test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Mobile Snapshot Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Takes a phone screenshot of the live page.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="structured data test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Structured Data Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks JSON-LD and microdata.</p><button class="pf-btn alt seo-open" type="button" data-name="Structured Data Test">Open</button></div><div class="seo-card pf-card" data-name="custom 404 error page test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Custom 404 Error Page Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks your 404 page on the live site.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="noindex tag test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Noindex Tag Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks for noindex in the page.</p><button class="pf-btn alt seo-open" type="button" data-name="Noindex Tag Test">Open</button></div><div class="seo-card pf-card" data-name="canonical tag test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Canonical Tag Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks the canonical link tag.</p><button class="pf-btn alt seo-open" type="button" data-name="Canonical Tag Test">Open</button></div><div class="seo-card pf-card" data-name="nofollow tag test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Nofollow Tag Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Checks for page-wide nofollow.</p><button class="pf-btn alt seo-open" type="button" data-name="Nofollow Tag Test">Open</button></div><div class="seo-card pf-card" data-name="disallow directive test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Disallow Directive Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks robots.txt disallow rules.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="meta refresh test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Meta Refresh Test</b><span class="pf-tag pf-ok" style="white-space:nowrap">Ready: paste HTML</span></div><p class="small" style="margin:6px 0 10px">Finds meta refresh redirects.</p><button class="pf-btn alt seo-open" type="button" data-name="Meta Refresh Test">Open</button></div><div class="seo-card pf-card" data-name="spf records test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">SPF Records Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks email SPF DNS records.</p><span class="small">Coming with our server</span></div><div class="seo-card pf-card" data-name="ads.txt validation test" style="margin:0;padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><b style="font-size:15px">Ads.txt Validation Test</b><span class="pf-tag pf-warn" style="white-space:nowrap">Needs live server</span></div><p class="small" style="margin:6px 0 10px">Checks your ads.txt file on the live site.</p><span class="small">Coming with our server</span></div></div><p class="small" id="seo-count"></p></div>
+<div class="pf-card" id="live-card"><h2>Live Website Check</h2>
+<p class="small">Type your website address. Our server checks robots.txt, sitemap, HTTPS, HSTS, redirects, 404 page, compression, SPF and more. Some results (speed, Core Web Vitals) need the speed key to be enabled.</p>
+<input id="lv-url" class="pf-input" placeholder="https://yourwebsite.com">
+<div class="pf-row"><button class="pf-btn" id="lv-run">Run live check</button></div>
+<div id="lv-msg" class="pf-msg"></div><div id="lv-out"></div></div>
+<div class="pf-card"><h2>Full On-Page SEO Audit</h2><p class="small">Paste your page HTML (View Source, Ctrl+A, Ctrl+C, then paste here). Optional: type your page URL for the Google preview. Runs about 25 checks in your browser.</p>
+<textarea id="au-html" class="pf-area" placeholder="Paste your page HTML here"></textarea>
+<input id="au-url" class="pf-input" placeholder="Page URL (optional), for example https://example.com/page">
+<div class="pf-row"><button class="pf-btn" id="au-run">Run full audit</button></div>
+<div id="au-sum" style="margin:8px 0;font-weight:700"></div><div id="au-out"></div></div>
+<div class="pf-card"><h2>Keyword Cloud</h2><p class="small">Bigger words appear more often in your text.</p>
+<textarea id="kc-text" class="pf-area" style="min-height:120px" placeholder="Paste your article text here"></textarea>
+<div class="pf-row"><button class="pf-btn" id="kc-run">Make cloud</button></div><div id="kc-out" style="line-height:1.9;text-align:center"></div></div>
+
+<div id="seo-msg" class="pf-msg"></div>
+</div>
+<noscript><div class="msg error">Please turn on JavaScript to use this tool.</div></noscript>
+</div>
+<script>
+(function(){
+
+var $=function(i){return document.getElementById(i);};
+var STOP=['the','a','an','and','or','of','to','in','is','it','for','on','with','as','at','by','be','this','that','are','was','from','your','you','we','our','will','can','not','but','if','so','into','about'];
+function tag(t,c){return '<span class="pf-tag '+c+'">'+t+'</span>';}
+$('seo-run').onclick=function(){
+  var h=$('seo-html').value;if(!h.trim()){$('seo-out').innerHTML='<p class="pf-msg error">Paste your HTML first.</p>';return;}
+  var doc=new DOMParser().parseFromString(h,'text/html');
+  var title=(doc.querySelector('title')||{}).textContent||'';
+  var md=doc.querySelector('meta[name="description"]'),desc=md?md.getAttribute('content')||'':'';
+  var can=doc.querySelector('link[rel="canonical"]');
+  var h1s=doc.querySelectorAll('h1').length;
+  var imgs=doc.querySelectorAll('img'),noalt=0;imgs.forEach(function(i){if(!i.getAttribute('alt'))noalt++;});
+  var out='';
+  out+='<p><b>Title</b> ('+title.length+' characters): '+(title.length>=30&&title.length<=60?tag('Good length','pf-ok'):tag('Aim for 30 to 60 characters','pf-warn'))+'</p>';
+  out+='<p><b>Meta description</b> ('+desc.length+' characters): '+(desc?(desc.length>=70&&desc.length<=160?tag('Good length','pf-ok'):tag('Aim for 70 to 160 characters','pf-warn')):tag('Missing','pf-bad'))+'</p>';
+  out+='<p><b>H1 headings</b>: '+h1s+' '+(h1s===1?tag('Good: exactly one','pf-ok'):tag('Use exactly one H1','pf-bad'))+'</p>';
+  out+='<p><b>Images without alt text</b>: '+noalt+' of '+imgs.length+' '+(noalt?tag('Add alt text','pf-warn'):tag('All good','pf-ok'))+'</p>';
+  out+='<p><b>Canonical link</b>: '+(can?tag('Present','pf-ok'):tag('Missing','pf-warn'))+'</p>';
+  $('seo-out').innerHTML=out;
+};
+$('kw-run').onclick=function(){
+  var t=$('kw-text').value.toLowerCase().replace(/[^a-z0-9\s']/g,' ');
+  var words=t.split(/\s+/).filter(function(w){return w.length>2&&STOP.indexOf(w)<0;});
+  if(!words.length){$('kw-out').innerHTML='<p class="pf-msg error">Paste some text first.</p>';return;}
+  var c={};words.forEach(function(w){c[w]=(c[w]||0)+1;});
+  var top=Object.keys(c).sort(function(a,b){return c[b]-c[a];}).slice(0,15);
+  var html='<table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th style="text-align:left;padding:6px;border-bottom:1px solid #e3e6ea">Word</th><th style="text-align:left;padding:6px;border-bottom:1px solid #e3e6ea">Count</th><th style="text-align:left;padding:6px;border-bottom:1px solid #e3e6ea">Density</th></tr>';
+  top.forEach(function(w){html+='<tr><td style="padding:6px">'+w+'</td><td style="padding:6px">'+c[w]+'</td><td style="padding:6px">'+(c[w]/words.length*100).toFixed(1)+'%</td></tr>';});
+  $('kw-out').innerHTML=html+'</table>';
+};
+
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);};
+$('mt-make').onclick=function(){
+  var t=$('mt-title').value.trim(),d=$('mt-desc').value.trim(),u=$('mt-url').value.trim();
+  if(!t){$('mt-out').value='Enter a title first.';return;}
+  function e(x){return x.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
+  var o='<title>'+e(t)+'</title>\n<meta name="description" content="'+e(d)+'">\n<meta property="og:title" content="'+e(t)+'">\n<meta property="og:description" content="'+e(d)+'">\n';
+  if(u)o+='<meta property="og:url" content="'+e(u)+'">\n<link rel="canonical" href="'+e(u)+'">\n';
+  $('mt-out').value=o;
+};
+$('mt-copy').onclick=function(){var v=$('mt-out').value;if(!v)return;navigator.clipboard.writeText(v);};
+function prev(){
+  var t=$('sp-title').value||'Your page title',d=$('sp-desc').value||'Your description appears here.',u=$('sp-url').value||'https://example.com';
+  var tt=t.length>60?t.slice(0,57)+'...':t, dd=d.length>160?d.slice(0,157)+'...':d;
+  $('sp-out').innerHTML='<div style="font-size:13px;color:#202124">'+u.replace(/</g,'&lt;')+'</div><div style="font-size:20px;color:#1a0dab;margin:4px 0">'+tt.replace(/</g,'&lt;')+'</div><div style="font-size:14px;color:#4d5156">'+dd.replace(/</g,'&lt;')+'</div>';
+}
+['sp-title','sp-desc','sp-url'].forEach(function(i){$(i).addEventListener('input',prev);});prev();
+$('lk-run').onclick=function(){
+  var doc=new DOMParser().parseFromString($('lk-html').value,'text/html');
+  var as=[].slice.call(doc.querySelectorAll('a[href]'));
+  if(!as.length){$('lk-out').innerHTML='<p class="pf-msg error">No links found, or the HTML is empty.</p>';return;}
+  var rows=as.map(function(a){var h=a.getAttribute('href')||'';var txt=(a.textContent||'').trim();
+    var kind=h===''||h==='#'?'Empty link':(/^(https?:|mailto:|tel:)/i.test(h)?'External':'Internal');
+    var cls=kind==='Empty link'?'pf-bad':(txt?'pf-ok':'pf-warn');
+    return '<tr><td style="padding:6px;word-break:break-all">'+h.replace(/</g,'&lt;')+'</td><td style="padding:6px">'+kind+'</td><td style="padding:6px"><span class="pf-tag '+cls+'">'+(txt?'Has text':'No anchor text')+'</span></td></tr>';}).join('');
+  $('lk-out').innerHTML='<p>'+as.length+' links found.</p><table style="width:100%;border-collapse:collapse;font-size:14px">'+rows+'</table>';
+};
+$('ho-run').onclick=function(){
+  var doc=new DOMParser().parseFromString($('ho-html').value,'text/html');
+  var hs=[].slice.call(doc.querySelectorAll('h1,h2,h3,h4,h5,h6'));
+  if(!hs.length){$('ho-out').innerHTML='<p class="pf-msg error">No headings found.</p>';return;}
+  var prev=0,warn='',html='';
+  hs.forEach(function(h){var n=+h.tagName[1];var jump=prev&&n>prev+1;if(jump)warn=' <span class="pf-tag pf-warn">Level skipped</span>';
+    html+='<div style="margin-left:'+((n-1)*18)+'px;padding:3px 0">H'+n+': '+(h.textContent||'').trim().replace(/</g,'&lt;').slice(0,120)+(jump?' <span class="pf-tag pf-warn">Level skipped</span>':'')+'</div>';prev=n;});
+  var h1=doc.querySelectorAll('h1').length;
+  $('ho-out').innerHTML=(h1===1?'<p><span class="pf-tag pf-ok">One H1: good</span></p>':'<p><span class="pf-tag pf-bad">Found '+h1+' H1 headings. Use one.</span></p>')+html;
+};
+function slug(t){return t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s-]/g,'').trim().replace(/[\s_-]+/g,'-').replace(/^-+|-+$/g,'');}
+$('sl-in').addEventListener('input',function(){$('sl-out').textContent=slug(this.value)||'';});
+$('sl-copy').onclick=function(){var v=$('sl-out').textContent;if(v)navigator.clipboard.writeText(v);};
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);};
+var STOP=['the','a','an','and','or','of','to','in','is','it','for','on','with','as','at','by','be','this','that','are','was','from','your','you','we','our','will','can','not','but','if','so','into','about','has','have','its','their','they','them','than','then','also','more','all','any','one','new','how','what','when','who','which'];
+function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function pill(st){return st==='ok'?'<span class="pf-tag pf-ok">Pass</span>':st==='warn'?'<span class="pf-tag pf-warn">Check</span>':'<span class="pf-tag pf-bad">Fail</span>';}
+function words(text){return text.toLowerCase().replace(/[^a-z0-9\s'-]/g,' ').split(/\s+/).filter(function(w){return w.length>2&&STOP.indexOf(w)<0;});}
+function topKeys(list,n){var c={};list.forEach(function(w){c[w]=(c[w]||0)+1;});return Object.keys(c).sort(function(a,b){return c[b]-c[a];}).slice(0,n).map(function(w){return {w:w,c:c[w]};});}
+$('au-run').onclick=function(){
+  var h=$('au-html').value;if(!h.trim()){$('au-out').innerHTML='<p class="pf-msg error">Paste your page HTML first.</p>';return;}
+  var doc=new DOMParser().parseFromString(h,'text/html');
+  var body=doc.body||doc.documentElement;
+  var bodyText=(body.textContent||'').replace(/\s+/g,' ').trim();
+  var title=((doc.querySelector('title')||{}).textContent||'').trim();
+  var mdEl=doc.querySelector('meta[name="description"]'),desc=mdEl?(mdEl.getAttribute('content')||'').trim():'';
+  var kw=topKeys(words(bodyText),5);
+  var R=[];
+  function add(name,st,detail){R.push({n:name,s:st,d:detail});}
+  // Title / description
+  add('Meta title',!title?'bad':(title.length>=30&&title.length<=60?'ok':'warn'),title?('Length '+title.length+' characters. Aim for 30 to 60.'):'Title is missing.');
+  add('Meta description',!desc?'bad':(desc.length>=70&&desc.length<=160?'ok':'warn'),desc?('Length '+desc.length+' characters. Aim for 70 to 160.'):'Description is missing.');
+  // Keywords usage
+  var inT=kw.filter(function(k){return title.toLowerCase().indexOf(k.w)>-1||desc.toLowerCase().indexOf(k.w)>-1;});
+  add('Keywords usage',kw.length&&inT.length>=2?'ok':(kw.length?'warn':'bad'),kw.length?('Top words in title or description: '+inT.length+' of '+kw.length+' ('+kw.map(function(k){return k.w;}).join(', ')+').'):'Not enough text to check.');
+  add('Most common keywords',kw.length?'ok':'warn',kw.length?('Top words: '+kw.map(function(k){return k.w+' ('+k.c+')';}).join(', ')+'.'):'No keywords found.');
+  // Social
+  var og=doc.querySelectorAll('meta[property^="og:"]').length,tw=doc.querySelectorAll('meta[name^="twitter:"]').length;
+  add('Social media meta tags',og>=3?'ok':(og||tw?'warn':'bad'),'Open Graph tags: '+og+', Twitter tags: '+tw+'.');
+  // Heading tags
+  var h1=doc.querySelectorAll('h1').length,h2=doc.querySelectorAll('h2').length;
+  add('Heading tags',h1===1&&h2>=1?'ok':(h1===0?'bad':'warn'),'H1: '+h1+', H2: '+h2+'. Use one H1 and clear H2 sections.');
+  // Images
+  var imgs=doc.querySelectorAll('img'),noalt=[].filter.call(imgs,function(i){return !i.getAttribute('alt');}).length;
+  add('Image alt test',!imgs.length?'ok':(noalt?'warn':'ok'),imgs.length?(noalt+' of '+imgs.length+' images have no alt text.'):'No images on this page.');
+  var noDim=[].filter.call(imgs,function(i){return !i.getAttribute('width')||!i.getAttribute('height');}).length;
+  add('Responsive image size',!imgs.length?'ok':(noDim?'warn':'ok'),noDim?(noDim+' images have no width or height set.'):'Images declare their size.');
+  var legacy=[].filter.call(imgs,function(i){return /\.(jpe?g|png)(\?|$)/i.test(i.getAttribute('src')||'');}).length;
+  add('Modern image format',!imgs.length?'ok':(legacy?'warn':'ok'),legacy?(legacy+' images use JPG or PNG. Consider WebP or AVIF.'):'No legacy JPG or PNG images found in tags.');
+  // Deprecated tags
+  var dep=['font','center','marquee','blink','big','strike','frameset','frame','applet','tt'];
+  var found=dep.filter(function(t){return doc.getElementsByTagName(t).length>0;});
+  add('Deprecated HTML tags',found.length?'warn':'ok',found.length?('Found: '+found.join(', ')+'.'):'No deprecated tags found.');
+  // Favicon / analytics
+  add('Favicon',doc.querySelector('link[rel~="icon"]')?'ok':'warn',doc.querySelector('link[rel~="icon"]')?'Favicon is declared.':'No favicon link tag found.');
+  var ga=/googletagmanager\.com\/gtag|google-analytics\.com|gtag\(|G-[A-Z0-9]{6,}/i.test(h);
+  add('Google Analytics',ga?'ok':'warn',ga?'Google Analytics code detected.':'Not detected. Analytics helps measure SEO results.');
+  // Plaintext emails
+  var emails=(bodyText.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g)||[]).length;
+  add('Plaintext emails',emails?'warn':'ok',emails?(emails+' email address(es) written in plain text. Spam bots can collect them.'):'No plain email addresses found.');
+  // Unsafe cross-origin links
+  var unsafe=[].filter.call(doc.querySelectorAll('a[target="_blank"]'),function(a){var r=(a.getAttribute('rel')||'');return !/noopener|noreferrer/.test(r);}).length;
+  add('Unsafe cross-origin links',unsafe?'warn':'ok',unsafe?(unsafe+' links open in a new tab without rel="noopener".'):'All new-tab links are safe.');
+  // Viewport
+  var vp=doc.querySelector('meta[name="viewport"]');
+  add('Meta viewport',vp?'ok':'bad',vp?'Viewport tag is present.':'Viewport tag is missing. The page will not scale on phones.');
+  // Media queries
+  var mq=/@media\s*\(/i.test(h)||/@media/i.test(h);
+  add('Media query responsive',mq?'ok':'warn',mq?'Media queries found in the page.':'No media queries in inline CSS. Check external CSS too.');
+  // Structured data
+  var ld=doc.querySelectorAll('script[type="application/ld+json"]').length;
+  var micro=doc.querySelectorAll('[itemscope]').length;
+  add('Structured data',ld+micro>0?'ok':'warn',ld+micro>0?('JSON-LD blocks: '+ld+', Microdata items: '+micro+'.'):'No structured data found. Add schema.org markup.');
+  // Canonical, noindex, nofollow, refresh
+  var can=doc.querySelector('link[rel="canonical"]');
+  add('Canonical tag',can?'ok':'warn',can?('Canonical: '+can.getAttribute('href')):'No canonical tag found.');
+  var robots=doc.querySelector('meta[name="robots"]'),rv=robots?(robots.getAttribute('content')||'').toLowerCase():'';
+  add('Noindex tag',/noindex/.test(rv)?'bad':'ok',/noindex/.test(rv)?'Page is set to noindex. It will not appear in search.':'Page is indexable.');
+  add('Nofollow tag',/nofollow/.test(rv)?'warn':'ok',/nofollow/.test(rv)?'Page-wide nofollow is set.':'No page-wide nofollow.');
+  var refresh=doc.querySelector('meta[http-equiv="refresh"]');
+  add('Meta refresh',refresh?'warn':'ok',refresh?'Meta refresh found. Use a server 301 redirect instead.':'No meta refresh found.');
+  // Charset
+  var cs=doc.querySelector('meta[charset]')||doc.querySelector('meta[http-equiv="Content-Type"]');
+  add('Charset declaration',cs?'ok':'bad',cs?'Charset is declared.':'No charset declared. Add <meta charset="UTF-8">.');
+  // Sizes
+  var kb=Math.round(new Blob([h]).size/1024);
+  add('HTML page size',kb<100?'ok':(kb<300?'warn':'bad'),'Raw HTML size: '+kb+' KB. Aim for under 100 KB.');
+  var nodes=doc.getElementsByTagName('*').length;
+  add('DOM size',nodes<1500?'ok':(nodes<3000?'warn':'bad'),'Elements in the page: '+nodes+'. Aim for under 1500.');
+  // Inline JS
+  var inl=doc.querySelectorAll('script:not([src]):not([type="application/ld+json"])').length;
+  add('Inline JavaScript',inl>5?'warn':'ok','Inline script blocks: '+inl+'.');
+  // Live URL note
+  var u=$('au-url').value.trim();
+  if(u)add('Page URL format',/^https:\/\//i.test(u)?'ok':'warn',/^https:\/\//i.test(u)?'Uses HTTPS.':'URL should start with https://.');
+  var bad=R.filter(function(r){return r.s==='bad';}).length,warn=R.filter(function(r){return r.s==='warn';}).length;
+  $('au-sum').innerHTML='Summary: '+R.length+' checks, '+(R.length-bad-warn)+' pass, '+warn+' to check, '+bad+' fail.';
+  $('au-out').innerHTML='<table style="width:100%;border-collapse:collapse;font-size:14px">'+R.map(function(r){return '<tr><td style="padding:8px;border-bottom:1px solid #e3e6ea;width:34%"><b>'+esc(r.n)+'</b></td><td style="padding:8px;border-bottom:1px solid #e3e6ea;width:12%">'+pill(r.s)+'</td><td style="padding:8px;border-bottom:1px solid #e3e6ea">'+esc(r.d)+'</td></tr>';}).join('')+'</table>';
+};
+$('kc-run').onclick=function(){
+  var w=words($('kc-text').value);if(!w.length){$('kc-out').innerHTML='<p class="pf-msg error">Paste some text first.</p>';return;}
+  var k=topKeys(w,30),max=k[0].c,min=k[k.length-1].c,cols=['#e5322d','#1d1f23','#4a4f57','#b42318','#127a3b'];
+  $('kc-out').innerHTML=k.map(function(x,i){var sz=14+Math.round((x.c-min)/((max-min)||1)*26);return '<span style="font-size:'+sz+'px;color:'+cols[i%cols.length]+';font-weight:700;margin:4px 8px;display:inline-block">'+esc(x.w)+'</span>';}).join('');
+};
+})();
+</script>
+<script>
+(function(){
+var f=document.getElementById('seo-filter'),grid=document.getElementById('seo-grid'),cnt=document.getElementById('seo-count');
+function upd(){var q=f.value.trim().toLowerCase(),n=0;[].forEach.call(grid.children,function(c){var ok=!q||c.getAttribute('data-name').indexOf(q)>-1;c.style.display=ok?'':'none';if(ok)n++;});cnt.textContent='Showing '+n+' of '+grid.children.length+' tools.';}
+f.addEventListener('input',upd);upd();
+[].forEach.call(document.querySelectorAll('.seo-open'),function(b){b.addEventListener('click',function(){
+  var t=document.getElementById('au-html');t.scrollIntoView({behavior:'smooth',block:'center'});t.focus();
+  var n=b.getAttribute('data-name');var note=document.getElementById('au-sum');
+  note.textContent='Paste your page HTML above, then press Run full audit. Result for "'+n+'" is in the table.';
+});});
+})();
+</script>
+<script>
+(function(){
+// Paste your Cloudflare Worker URL here after deploying (example: https://pdfify-seo.yourname.workers.dev)
+var LIVE_API='';
+var $=function(i){return document.getElementById(i);};
+function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+var ST={ok:'<span class="pf-tag pf-ok">Pass</span>',warn:'<span class="pf-tag pf-warn">Check</span>',bad:'<span class="pf-tag pf-bad">Fail</span>'};
+$('lv-run').onclick=async function(){
+  var u=$('lv-url').value.trim();
+  if(!u){$('lv-msg').textContent='Type a website address first.';$('lv-msg').className='pf-msg error';return;}
+  if(!LIVE_API){$('lv-msg').textContent='Live check is not connected yet. The server checker is being set up.';$('lv-msg').className='pf-msg error';return;}
+  $('lv-msg').textContent='Checking... this can take up to 20 seconds.';$('lv-msg').className='pf-msg';$('lv-out').innerHTML='';
+  try{
+    var r=await fetch(LIVE_API.replace(/\/$/,'')+'/check?url='+encodeURIComponent(u));
+    var d=await r.json();
+    if(!r.ok){throw new Error(d.error||'Check failed.');}
+    $('lv-msg').textContent='Done. Checked: '+d.url;$('lv-msg').className='pf-msg ok';
+    $('lv-out').innerHTML='<table style="width:100%;border-collapse:collapse;font-size:14px">'+d.results.map(function(x){return '<tr><td style="padding:8px;border-bottom:1px solid #e3e6ea;width:34%"><b>'+esc(x.name)+'</b></td><td style="padding:8px;border-bottom:1px solid #e3e6ea;width:12%">'+(ST[x.status]||'')+'</td><td style="padding:8px;border-bottom:1px solid #e3e6ea">'+esc(x.detail)+'</td></tr>';}).join('')+'</table>';
+  }catch(e){$('lv-msg').textContent='Could not run the check: '+e.message;$('lv-msg').className='pf-msg error';}
+};
+})();
+</script>
+</body>
+</html>

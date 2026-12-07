@@ -1,0 +1,374 @@
+{
+  "service": "SEO tools",
+  "total": 61,
+  "ready": 27,
+  "needs_server": 34,
+  "tools": [
+    {
+      "name": "Meta Title Test",
+      "status": "ready",
+      "description": "Checks title length and presence.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Meta Description Test",
+      "status": "ready",
+      "description": "Checks description length and presence.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Google Search Results Preview Test",
+      "status": "ready",
+      "description": "Shows how title and description look in Google.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Social Media Meta Tags Test",
+      "status": "ready",
+      "description": "Checks Open Graph and Twitter tags.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Most Common Keywords Test",
+      "status": "ready",
+      "description": "Lists the most used words on the page.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Keywords Usage Test",
+      "status": "ready",
+      "description": "Checks whether top keywords appear in title and description.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Keywords Cloud Test",
+      "status": "ready",
+      "description": "Shows top words as a cloud.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Related Keywords Test",
+      "status": "needs_server",
+      "description": "Finds related search terms. Needs search data from our server.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Competitor Domains Test",
+      "status": "needs_server",
+      "description": "Compares with competitor sites. Needs live data.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Heading Tags Test",
+      "status": "ready",
+      "description": "Checks H1 and H2 structure.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Robots.txt Test",
+      "status": "needs_server",
+      "description": "Reads your robots.txt file from the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Sitemap Test",
+      "status": "needs_server",
+      "description": "Checks your XML sitemap on the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Image Alt Test",
+      "status": "ready",
+      "description": "Finds images without alt text.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Responsive Image Test",
+      "status": "ready",
+      "description": "Checks image width and height attributes.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Image Aspect Ratio Test",
+      "status": "ready",
+      "description": "Checks that images declare their size to avoid layout shift.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Deprecated HTML Tags Test",
+      "status": "ready",
+      "description": "Finds old tags like font and center.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Google Analytics Test",
+      "status": "ready",
+      "description": "Detects Google Analytics code.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Favicon Test",
+      "status": "ready",
+      "description": "Checks the favicon link tag.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Backlinks Test",
+      "status": "needs_server",
+      "description": "Counts links from other websites. Needs backlink data.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "JS Error Test",
+      "status": "needs_server",
+      "description": "Finds JavaScript errors on the live page.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Console Errors Test",
+      "status": "needs_server",
+      "description": "Lists browser console errors on the live page.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Charset Declaration Test",
+      "status": "ready",
+      "description": "Checks the page charset tag.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "HTML Page Size Test",
+      "status": "ready",
+      "description": "Checks the size of the HTML.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "DOM Size Test",
+      "status": "ready",
+      "description": "Counts page elements.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "HTML Compression/GZIP Test",
+      "status": "needs_server",
+      "description": "Checks server compression. Needs live server check.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Site Loading Speed Test",
+      "status": "needs_server",
+      "description": "Measures page load time on the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "JS Execution Time Test",
+      "status": "needs_server",
+      "description": "Measures JavaScript run time on the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Page Objects Test",
+      "status": "needs_server",
+      "description": "Counts files the live page loads.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "CDN Usage Test",
+      "status": "needs_server",
+      "description": "Checks if a CDN serves your files.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Modern Image Format Test",
+      "status": "ready",
+      "description": "Finds JPG and PNG images that could be WebP or AVIF.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Image Metadata Test",
+      "status": "needs_server",
+      "description": "Reads image metadata from live files.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Image Caching Test",
+      "status": "needs_server",
+      "description": "Checks cache headers for images.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "JavaScript Caching Test",
+      "status": "needs_server",
+      "description": "Checks cache headers for JavaScript files.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "CSS Caching Test",
+      "status": "needs_server",
+      "description": "Checks cache headers for CSS files.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "JavaScript Minification Test",
+      "status": "needs_server",
+      "description": "Checks whether JavaScript files are minified.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "CSS Minification Test",
+      "status": "needs_server",
+      "description": "Checks whether CSS files are minified.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Render Blocking Resources Test",
+      "status": "needs_server",
+      "description": "Finds files that delay the first display.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "URL Redirects Test",
+      "status": "needs_server",
+      "description": "Checks redirect chains on the live URL.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Time To First Byte Test",
+      "status": "needs_server",
+      "description": "Measures server response time.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "First Contentful Paint Test",
+      "status": "needs_server",
+      "description": "Measures when the first content appears.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Largest Contentful Paint Test",
+      "status": "needs_server",
+      "description": "Measures main content load time.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Cumulative Layout Shift Test",
+      "status": "needs_server",
+      "description": "Measures layout movement while loading.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "URL Canonicalization Test",
+      "status": "needs_server",
+      "description": "Checks www and non-www and trailing slash versions.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "SSL Checker and HTTPS Test",
+      "status": "needs_server",
+      "description": "Checks the SSL certificate and HTTPS.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Mixed Content Test",
+      "status": "needs_server",
+      "description": "Finds HTTP files on HTTPS pages.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "HTTP2 Test",
+      "status": "needs_server",
+      "description": "Checks whether HTTP/2 is enabled.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "HSTS Test",
+      "status": "needs_server",
+      "description": "Checks the HSTS security header.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Plaintext Emails Test",
+      "status": "ready",
+      "description": "Finds email addresses written in plain text.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Unsafe Cross-Origin Links Test",
+      "status": "ready",
+      "description": "Finds new-tab links without noopener.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Meta Viewport Test",
+      "status": "ready",
+      "description": "Checks the mobile viewport tag.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Media Query Responsive Test",
+      "status": "ready",
+      "description": "Checks responsive CSS media queries.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Mobile Snapshot Test",
+      "status": "needs_server",
+      "description": "Takes a phone screenshot of the live page.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Structured Data Test",
+      "status": "ready",
+      "description": "Checks JSON-LD and microdata.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Custom 404 Error Page Test",
+      "status": "needs_server",
+      "description": "Checks your 404 page on the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Noindex Tag Test",
+      "status": "ready",
+      "description": "Checks for noindex in the page.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Canonical Tag Test",
+      "status": "ready",
+      "description": "Checks the canonical link tag.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Nofollow Tag Test",
+      "status": "ready",
+      "description": "Checks for page-wide nofollow.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "Disallow Directive Test",
+      "status": "needs_server",
+      "description": "Checks robots.txt disallow rules.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Meta Refresh Test",
+      "status": "ready",
+      "description": "Finds meta refresh redirects.",
+      "where": "paste HTML in Full On-Page SEO Audit"
+    },
+    {
+      "name": "SPF Records Test",
+      "status": "needs_server",
+      "description": "Checks email SPF DNS records.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    },
+    {
+      "name": "Ads.txt Validation Test",
+      "status": "needs_server",
+      "description": "Checks your ads.txt file on the live site.",
+      "where": "Cloudflare Worker: workers/seo-live-checker.js"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "service": "WiFi tools",
+  "total": 4,
+  "tools": [
+    {
+      "slug": "wifi-tools",
+      "name": "WiFi QR Code Generator",
+      "path": "/wifi-tools/",
+      "status": "ready",
+      "note": "Make a WiFi QR code (uses qrcodejs from cdnjs)"
+    },
+    {
+      "slug": "wifi-tools",
+      "name": "Password Strength",
+      "path": "/wifi-tools/",
+      "status": "ready",
+      "note": "Checks password strength in the browser"
+    },
+    {
+      "slug": "wifi-tools",
+      "name": "IP Subnet Calculator",
+      "path": "/wifi-tools/",
+      "status": "ready",
+      "note": "Network, broadcast, mask, usable hosts"
+    },
+    {
+      "slug": "wifi-tools",
+      "name": "WiFi Scan App (install)",
+      "path": "/wifi-tools/",
+      "status": "link",
+      "url": "https://wifiscan.online/",
+      "note": "Redirects to wifiscan.online for install"
+    }
+  ]
+}

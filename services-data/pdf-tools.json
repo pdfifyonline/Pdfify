@@ -1,0 +1,337 @@
+{
+  "service": "PDF tools",
+  "total": 43,
+  "groups": [
+    {
+      "name": "Organize PDF",
+      "tools": [
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "icon": "fa-object-group",
+          "path": "/merge-pdf/",
+          "file": "merge-pdf/index.html"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "icon": "fa-scissors",
+          "path": "/split-pdf/",
+          "file": "split-pdf/index.html"
+        },
+        {
+          "slug": "remove-pages",
+          "name": "Remove Pages",
+          "icon": "fa-trash-can",
+          "path": "/remove-pages/",
+          "file": "remove-pages/index.html"
+        },
+        {
+          "slug": "extract-pages",
+          "name": "Extract Pages",
+          "icon": "fa-file-export",
+          "path": "/extract-pages/",
+          "file": "extract-pages/index.html"
+        },
+        {
+          "slug": "organize-pdf",
+          "name": "Organize PDF",
+          "icon": "fa-table-cells-large",
+          "path": "/organize-pdf/",
+          "file": "organize-pdf/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Optimize PDF",
+      "tools": [
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "icon": "fa-compress",
+          "path": "/compress-pdf/",
+          "file": "compress-pdf/index.html"
+        },
+        {
+          "slug": "repair-pdf",
+          "name": "Repair PDF",
+          "icon": "fa-wrench",
+          "path": "/repair-pdf/",
+          "file": "repair-pdf/index.html"
+        },
+        {
+          "slug": "scan-pdf",
+          "name": "Scan to PDF",
+          "icon": "fa-camera",
+          "path": "/scan-pdf/",
+          "file": "scan-pdf/index.html"
+        },
+        {
+          "slug": "ocr-pdf",
+          "name": "OCR PDF",
+          "icon": "fa-eye",
+          "path": "/ocr-pdf/",
+          "file": "ocr-pdf/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Convert to PDF",
+      "tools": [
+        {
+          "slug": "jpg-to-pdf",
+          "name": "JPG to PDF",
+          "icon": "fa-image",
+          "path": "/jpg-to-pdf/",
+          "file": "jpg-to-pdf/index.html"
+        },
+        {
+          "slug": "png-to-pdf",
+          "name": "PNG to PDF",
+          "icon": "fa-file-image",
+          "path": "/png-to-pdf/",
+          "file": "png-to-pdf/index.html"
+        },
+        {
+          "slug": "word-to-pdf",
+          "name": "WORD to PDF",
+          "icon": "fa-file-word",
+          "path": "/word-to-pdf/",
+          "file": "word-to-pdf/index.html"
+        },
+        {
+          "slug": "html-to-pdf",
+          "name": "HTML to PDF",
+          "icon": "fa-code",
+          "path": "/html-to-pdf/",
+          "file": "html-to-pdf/index.html"
+        },
+        {
+          "slug": "text-to-document",
+          "name": "Text to Document",
+          "icon": "fa-file-lines",
+          "path": "/text-to-document/",
+          "file": "text-to-document/index.html"
+        },
+        {
+          "slug": "excel-to-pdf",
+          "name": "EXCEL to PDF",
+          "icon": "fa-file-excel",
+          "path": "/excel-to-pdf/",
+          "file": "excel-to-pdf/index.html"
+        },
+        {
+          "slug": "powerpoint-to-pdf",
+          "name": "POWERPOINT to PDF",
+          "icon": "fa-file-powerpoint",
+          "path": "/powerpoint-to-pdf/",
+          "file": "powerpoint-to-pdf/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Convert from PDF",
+      "tools": [
+        {
+          "slug": "pdf-to-word",
+          "name": "PDF to WORD",
+          "icon": "fa-file-word",
+          "path": "/pdf-to-word/",
+          "file": "pdf-to-word/index.html"
+        },
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to JPG",
+          "icon": "fa-file-image",
+          "path": "/pdf-to-jpg/",
+          "file": "pdf-to-jpg/index.html"
+        },
+        {
+          "slug": "pdf-to-png",
+          "name": "PDF to PNG",
+          "icon": "fa-images",
+          "path": "/pdf-to-png/",
+          "file": "pdf-to-png/index.html"
+        },
+        {
+          "slug": "pdf-to-powerpoint",
+          "name": "PDF to POWERPOINT",
+          "icon": "fa-file-powerpoint",
+          "path": "/pdf-to-powerpoint/",
+          "file": "pdf-to-powerpoint/index.html"
+        },
+        {
+          "slug": "pdf-to-pdfa",
+          "name": "PDF to PDF/A",
+          "icon": "fa-box-archive",
+          "path": "/pdf-to-pdfa/",
+          "file": "pdf-to-pdfa/index.html"
+        },
+        {
+          "slug": "pdf-to-excel",
+          "name": "PDF to EXCEL",
+          "icon": "fa-file-excel",
+          "path": "/pdf-to-excel/",
+          "file": "pdf-to-excel/index.html"
+        },
+        {
+          "slug": "pdf-to-text",
+          "name": "Copy PDF Text",
+          "icon": "fa-copy",
+          "path": "/pdf-to-text/",
+          "file": "pdf-to-text/index.html"
+        },
+        {
+          "slug": "pdf-to-markdown",
+          "name": "PDF to Markdown",
+          "icon": "fa-hashtag",
+          "path": "/pdf-to-markdown/",
+          "file": "pdf-to-markdown/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Edit & Security",
+      "tools": [
+        {
+          "slug": "edit-pdf",
+          "name": "Edit PDF",
+          "icon": "fa-pen-to-square",
+          "path": "/edit-pdf/",
+          "file": "edit-pdf/index.html"
+        },
+        {
+          "slug": "rotate-pdf",
+          "name": "Rotate PDF",
+          "icon": "fa-rotate",
+          "path": "/rotate-pdf/",
+          "file": "rotate-pdf/index.html"
+        },
+        {
+          "slug": "crop-pdf",
+          "name": "Crop PDF",
+          "icon": "fa-crop-simple",
+          "path": "/crop-pdf/",
+          "file": "crop-pdf/index.html"
+        },
+        {
+          "slug": "add-page-numbers",
+          "name": "Add Page Numbers",
+          "icon": "fa-list-ol",
+          "path": "/add-page-numbers/",
+          "file": "add-page-numbers/index.html"
+        },
+        {
+          "slug": "watermark-pdf",
+          "name": "Watermark PDF",
+          "icon": "fa-droplet",
+          "path": "/watermark-pdf/",
+          "file": "watermark-pdf/index.html"
+        },
+        {
+          "slug": "sign-pdf",
+          "name": "Sign PDF",
+          "icon": "fa-signature",
+          "path": "/sign-pdf/",
+          "file": "sign-pdf/index.html"
+        },
+        {
+          "slug": "redact-pdf",
+          "name": "Redact PDF",
+          "icon": "fa-user-secret",
+          "path": "/redact-pdf/",
+          "file": "redact-pdf/index.html"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "icon": "fa-unlock",
+          "path": "/unlock-pdf/",
+          "file": "unlock-pdf/index.html"
+        },
+        {
+          "slug": "pro-pdf-edit",
+          "name": "Pro PDF Edit",
+          "icon": "fa-pen-ruler",
+          "path": "/pro-pdf-edit/",
+          "file": "pro-pdf-edit/index.html"
+        },
+        {
+          "slug": "protect-pdf",
+          "name": "Protect PDF",
+          "icon": "fa-lock",
+          "path": "/protect-pdf/",
+          "file": "protect-pdf/index.html"
+        },
+        {
+          "slug": "compare-pdf",
+          "name": "Compare PDF",
+          "icon": "fa-code-compare",
+          "path": "/compare-pdf/",
+          "file": "compare-pdf/index.html"
+        },
+        {
+          "slug": "fill-pdf-form",
+          "name": "PDF Forms",
+          "icon": "fa-file-pen",
+          "path": "/fill-pdf-form/",
+          "file": "fill-pdf-form/index.html"
+        },
+        {
+          "slug": "summarize-pdf",
+          "name": "Summarize PDF",
+          "icon": "fa-list-check",
+          "path": "/summarize-pdf/",
+          "file": "summarize-pdf/index.html"
+        },
+        {
+          "slug": "pdf-editor-direct",
+          "name": "Direct PDF Editor",
+          "icon": "fa-pen-to-square",
+          "path": "/pdf-editor-direct/",
+          "file": "pdf-editor-direct/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Developer & Documents",
+      "tools": [
+        {
+          "slug": "html-editor",
+          "name": "HTML Editor",
+          "icon": "fa-code",
+          "path": "/html-editor/",
+          "file": "html-editor/index.html"
+        },
+        {
+          "slug": "markdown-editor",
+          "name": "Markdown Editor",
+          "icon": "fa-hashtag",
+          "path": "/markdown-editor/",
+          "file": "markdown-editor/index.html"
+        },
+        {
+          "slug": "xml-tools",
+          "name": "XML Formatter",
+          "icon": "fa-file-code",
+          "path": "/xml-tools/",
+          "file": "xml-tools/index.html"
+        },
+        {
+          "slug": "json-tools",
+          "name": "JSON Formatter",
+          "icon": "fa-brackets-curly",
+          "path": "/json-tools/",
+          "file": "json-tools/index.html"
+        },
+        {
+          "slug": "word-counter",
+          "name": "Word Counter",
+          "icon": "fa-spell-check",
+          "path": "/word-counter/",
+          "file": "word-counter/index.html"
+        }
+      ]
+    }
+  ]
+}
