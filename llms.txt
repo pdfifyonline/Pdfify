@@ -1,0 +1,16 @@
+# PDFify Online
+
+> PDFify is a browser-focused collection of free PDF and document tools. Most file processing happens locally in the visitor's browser.
+
+## Main pages
+
+- [Home](https://pdfify.online/): Tool directory and introduction.
+- [All tools](https://pdfify.online/tools/): Browse available utilities.
+- [PDF to Word](https://pdfify.online/pdf-to-word/): Convert PDF documents to Word format.
+- [Word to PDF](https://pdfify.online/word-to-pdf/): Convert Word documents to PDF.
+- [Merge PDF](https://pdfify.online/merge-pdf/): Combine PDF files.
+- [Split PDF](https://pdfify.online/split-pdf/): Split a PDF into separate files.
+- [PDF to JPG](https://pdfify.online/pdf-to-jpg/): Convert PDF pages to images.
+- [JPG to PDF](https://pdfify.online/jpg-to-pdf/): Create PDF files from images.
+- [Privacy policy](https://pdfify.online/privacy/): Privacy and data handling information.
+- [Terms](https://pdfify.online/terms/): Terms of service.
