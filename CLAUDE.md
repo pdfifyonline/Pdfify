@@ -36,13 +36,46 @@ Avoid unnecessary new dependencies. Existing browser dependencies may include:
 - Font Awesome
 - Google Analytics
 
-## Color theme
+## Design (clean, HD-crisp)
 
-- The rotating theme-color feature was removed on 2026-12-13 at the owner's
-  request. Pages use the fixed original red-and-white theme embedded in each
-  page. Do not re-add `theme.js` or any rotating/randomized color palette.
-- Preserve the white tool surfaces and dark text; colors must keep readable
-  contrast.
+- Fixed original red theme: primary `#c62828`, hover `#a31515`, theme-color
+  `#c62828`. The rotating theme-color feature was removed on 2026-12-13 at
+  the owner's request. Do not re-add `theme.js` or any rotating palette.
+- White sticky header; logo is "PDFify" in dark bold text followed by our own
+  plain inline-SVG red heart (vector, retina-sharp; no raster logo, no
+  folded-corner heart artwork).
+- Light warm off-white/pale-pink page background (`#fdf6f5`), white cards
+  with soft shadow and 16px radius, red square icon tiles with white glyphs,
+  dark active category pill, pill search box. Homepage grid: 1 column
+  mobile, 2 columns >=700px, 3 columns >=1024px (max width 1180px).
+- Crisp type: system font stack, antialiased, tight heading letter-spacing,
+  strong contrast, clean spacing, no muddy gradients/heavy shadows.
+- The shared design overrides live in each page's `<style id="pdfify-design">`
+  block; keep new pages consistent with it. Homepage title, H1 and bio text
+  are the owner's originals — do not change them without asking.
+
+## SEO tags (every page)
+
+- Exactly one each: title, meta description, canonical, robots
+  `index, follow, max-image-preview:large`, theme-color `#c62828`.
+- Open Graph (type website, site_name "PDFify Online", title, description,
+  url = canonical, image `https://pdfify.online/icon-512.png`) and Twitter
+  `summary_large_image` card with title/description/image.
+- JSON-LD: homepage WebSite + Organization; tool pages WebApplication
+  (free offer, no ratings) + BreadcrumbList; info pages WebPage +
+  BreadcrumbList; FAQPage only from real on-page FAQ Q&As. No fake
+  ratings/reviews/prices. Escape `<` as `\u003c` inside JSON-LD.
+- Every navigational link must be a crawlable `<a href="/path/">`;
+  no empty/`javascript:`/onclick-only navigation.
+
+## Speed
+
+- Font Awesome loads non-render-blocking (preload + onload swap, noscript
+  fallback) with preconnect to cdnjs; preconnect to any other CDN origin a
+  page actually uses (googletagmanager, jsdelivr, unpkg). GA stays async.
+- Keep homepage lean: no dead CSS, lazy-load below-fold images with
+  width set. Baseline 2026-12-13: PageSpeed mobile Performance 98,
+  desktop 100, SEO 92 — do not regress below 98 mobile.
 
 ## Working with pages
 

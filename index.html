@@ -6,22 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="last-modified" content="2026-11-11">
     
-    <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:title" content="PDFify Online - Free Real-Time Online PDF Tools & Converter">
-    <meta property="og:description" content="PDFify.online is a 100% free online PDF editor and converter. Easily merge, split, compress, sign, and convert your PDF files securely.">
-    <meta property="og:url" content="https://pdfify.online/">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://pdfify.online/icon-512.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
-    <meta property="og:image:alt" content="PDFify Online logo">
     
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PDFify Online - Free Real-Time Online PDF Tools & Converter">
-    <meta name="twitter:description" content="PDFify.online is a 100% free online PDF editor and converter. Merge, split, compress, sign, and convert PDF, Word, JPG, and PNG files instantly in your browser.">
-    <meta name="twitter:image" content="https://pdfify.online/icon-512.png">
+    
+    
        
     <title>PDFify Online – Free Real-Time Online PDF Tools & Converter</title>
     <meta name="title" content="PDFify Online – Free Real-Time Online PDF Tools & Converter">
@@ -34,43 +21,17 @@
     <!-- Google Search Console Verification Meta Tag -->
     <meta name="google-site-verification" content="f7a075e9edc2152b">
      
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "PDFify Online",
-      "url": "https://pdfify.online/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://pdfify.online/icon-512.png"
-      },
-      "sameAs": [
-        "https://fb.pdfify.online",
-        "https://insta.pdfify.online",
-        "https://www.youtube.com/@pdfify.online"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "email": "pdfify963@gmail.com",
-        "contactType": "customer support"
-      },
-      "founder": {
-        "@type": "Person",
-        "name": "Muhammad Kamran"
-      }
-    }
-    </script>
-     
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="manifest" href="/manifest.webmanifest">
-    <meta name="theme-color" content="#e5322d">
+    <meta name="theme-color" content="#c62828">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <style>
         :root {
-            --primary-red: #e5322d;
-            --primary-hover: #c8231f;
+            --primary-red: #c62828;
+            --primary-hover: #a31515;
             --dark-navy: #1f2430;
             --light-bg: #ffffff;
             --border-color: #e2e8f0;
@@ -86,12 +47,11 @@
         .menu-btn { font-size: 18px; cursor: pointer; color: var(--dark-navy); }
         
         .logo { font-size: 20px; font-weight: 800; color: var(--dark-navy); text-decoration: none; cursor: pointer; display: flex; align-items: center; gap: 3px; }
-        .logo i { color: var(--primary-red); font-size: 22px; filter: drop-shadow(0 2px 4px rgba(229,50,45,0.3)); }
+        .logo i { color: var(--primary-red); font-size: 22px; filter: drop-shadow(0 2px 4px rgba(198,40,40,0.3)); }
         .logo span { color: var(--primary-red); }
 
         .header-right { display: flex; align-items: center; gap: 8px; }
         .install-btn { background: #0d9488; color: #fff; border: none; padding: 5px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; cursor: pointer; display: none; align-items: center; gap: 4px; }
-        .share-btn { background: var(--primary-red); color: #fff; border: none; padding: 5px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 4px; }
         .grid-menu-btn { font-size: 16px; cursor: pointer; color: var(--dark-navy); width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #f1f5f9; }
 
         .drawer-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 2000; }
@@ -130,12 +90,6 @@
         .app-install-btn span { display: block; font-size: 11px; opacity: 0.9; margin-top: 2px; }
         .product-desc { font-size: 11px; color: #666; font-weight: normal; display: block; margin-top: 2px; }
 
-        .auth-buttons { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--border-color); }
-        .btn-login { background: #ffffff; color: var(--primary-red); border: 1px solid var(--primary-red); padding: 10px; border-radius: 6px; text-align: center; font-weight: 700; text-decoration: none; font-size: 14px; }
-        .btn-signup { background: var(--primary-red); color: #ffffff; border: none; padding: 10px; border-radius: 6px; text-align: center; font-weight: 700; text-decoration: none; font-size: 14px; }
-        .btn-login:hover { background: #fff5f5; }
-        .btn-signup:hover { background: var(--primary-hover); }
-
         .hero-section { text-align: center; padding: 25px 15px; background: #ffffff; border-bottom: 1px solid var(--border-color); margin-bottom: 20px; }
         .hero-section p.sub-text { color: #555; font-size: 13px; font-weight: 500; max-width: 800px; margin: 0 auto 12px; }
 
@@ -166,14 +120,10 @@
     </style>
 <style id="pdfify-search-css">
 .tool-search{display:block;width:100%;max-width:560px;margin:0 auto 18px;padding:14px 20px;border:1px solid #d9dee5;border-radius:999px;font-size:15px;background:#fff;box-shadow:0 2px 10px rgba(22,22,22,.06);outline:none}
-.tool-search:focus{border-color:#e5322d;box-shadow:0 0 0 3px rgba(229,50,45,.15)}
-.tool-card .tool-icon{color:#e5322d}
+.tool-search:focus{border-color:#c62828;box-shadow:0 0 0 3px rgba(198,40,40,.15)}
+.tool-card .tool-icon{color:#c62828}
 </style>
-<style id="hdr-auth-css">
-.hdr-login{color:#1f2937;text-decoration:none;font-size:13px;font-weight:700;padding:7px 12px}
-.hdr-signup{background:#e5322d;color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px}
-@media (max-width:420px){.hdr-login{display:none}}
-</style>
+
 <style id="pdfify-look">
 body{background:#f6f5f9 !important}
 .hero-section{text-align:center;padding:28px 12px 8px}
@@ -192,13 +142,107 @@ body{background:#f6f5f9 !important}
 </style>
 <style id="desktop-width">@media (min-width:900px){.main-container{max-width:940px !important}.hero-section,.tools-grid,.filter-tags,#tool-search{max-width:900px !important}.tool-search{max-width:640px !important}}</style>
 <style>.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PDFify Online">
+    <meta property="og:title" content="PDFify Online – Free Real-Time Online PDF Tools &amp; Converter">
+    <meta property="og:description" content="PDFify.online is a 100% free online PDF editor and converter. Merge, split, compress, sign, and convert PDF, Word, JPG, and PNG files instantly in your browser.">
+    <meta property="og:url" content="https://pdfify.online/">
+    <meta property="og:image" content="https://pdfify.online/icon-512.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="PDFify Online logo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PDFify Online – Free Real-Time Online PDF Tools &amp; Converter">
+    <meta name="twitter:description" content="PDFify.online is a 100% free online PDF editor and converter. Merge, split, compress, sign, and convert PDF, Word, JPG, and PNG files instantly in your browser.">
+    <meta name="twitter:image" content="https://pdfify.online/icon-512.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "PDFify Online",
+      "url": "https://pdfify.online/",
+      "description": "PDFify.online is a 100% free online PDF editor and converter. Merge, split, compress, sign, and convert PDF, Word, JPG, and PNG files instantly in your browser.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PDFify Online"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "PDFify Online",
+      "url": "https://pdfify.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pdfify.online/icon-512.png"
+      },
+      "sameAs": [
+        "https://fb.pdfify.online",
+        "https://insta.pdfify.online",
+        "https://www.youtube.com/@pdfify.online"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "pdfify963@gmail.com",
+        "contactType": "customer support"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Muhammad Kamran"
+      }
+    }
+  ]
+}
+    </script>
+
+<style id="pdfify-design">
+:root{--primary-red:#c62828;--primary-hover:#a31515;--dark-navy:#1f2430;--light-bg:#fdf6f5;--border-color:#eadfdd}
+html{-webkit-text-size-adjust:100%}
+body{background:#fdf6f5;color:#26303d;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header{background:#fff;border-bottom:1px solid #f0e2e0;box-shadow:0 1px 10px rgba(31,36,48,.05)}
+.nav-container{max-width:1180px;padding:12px 18px}
+.logo{font-size:25px;font-weight:800;letter-spacing:-.5px;color:#1f2430;display:inline-flex;align-items:center;gap:5px;text-decoration:none}
+.logo span{color:#1f2430}
+.logo-heart{width:25px;height:25px;flex-shrink:0}
+.menu-btn,.grid-menu-btn{color:#1f2430}
+.grid-menu-btn{background:#fdf0ef}
+i[class*="fa-"]{display:inline-block;min-width:1em;text-align:center}
+.main-container{max-width:1180px;padding:18px}
+.hero-section{background:transparent;border-bottom:none;text-align:center;padding:38px 16px 10px;margin-bottom:8px}
+.hero-title,h1{color:#1f2430;letter-spacing:-.6px}
+.hero-title{font-size:40px;line-height:1.12;font-weight:800}
+.hero-section .sub-text,.sub-text{font-size:17px;color:#4b5563;line-height:1.55}
+.tool-search{background:#fff;border:1px solid #e5d5d3;border-radius:999px;padding:15px 22px;box-shadow:0 2px 12px rgba(31,36,48,.06)}
+.tool-search:focus{border-color:#c62828;box-shadow:0 0 0 3px rgba(198,40,40,.14);outline:none}
+.filter-tags{gap:10px}
+.tag-btn{background:#fff;border:1px solid #e0d2d0;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;color:#1f2430;text-decoration:none}
+.tag-btn.active{background:#1f2430;color:#fff;border-color:#1f2430}
+.tag-btn:hover{border-color:#c62828;color:#c62828}
+.tag-btn.active:hover{color:#fff}
+.tools-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.tool-card{background:#fff;border:1px solid #f0e4e2;border-radius:16px;padding:22px;box-shadow:0 3px 14px rgba(31,36,48,.06);display:flex;gap:16px;align-items:flex-start;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.tool-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(31,36,48,.10);border-color:#e8c9c6}
+.tool-card .tool-icon{width:52px;height:52px;min-width:52px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#c62828;color:#fff;font-size:22px;flex-shrink:0}
+.tool-card h3{font-size:17px;color:#1f2430;margin:0 0 4px;letter-spacing:-.2px}
+.tool-card p{font-size:14px;color:#5b6472;line-height:1.5;margin:0}
+.pf-btn,.btn-signup,.app-install-btn{background:#c62828;border-color:#c62828}
+.pf-btn:hover,.app-install-btn:hover{background:#a31515}
+.faq details,.doc,.tool-box,.upload-box{border-color:#f0e4e2;border-radius:14px}
+img{max-width:100%}
+@media(min-width:700px){.tools-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.tools-grid{grid-template-columns:repeat(3,1fr)}.hero-title{font-size:46px}}
+@media(max-width:640px){.hero-title{font-size:31px}.hero-section{padding:28px 8px 6px}.tool-card{padding:18px}.logo{font-size:23px}.logo-heart{width:23px;height:23px}}
+</style>
 </head>
 <body>
     <header>
         <div class="nav-container">
             <div class="header-left">
                 <div class="menu-btn" onclick="toggleLeftDrawer()" title="All Tools Menu"><i class="fa-solid fa-bars"></i></div>
-                <a href="/" class="logo"><span>PDFify</span><i class="fa-solid fa-heart"></i></a>
+                <a href="/" class="logo">PDFify<svg class="logo-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#c62828"/></svg></a>
             </div>
             <div class="header-right">
                 <button class="install-btn" id="installBtn" onclick="installApp()"><i class="fa-solid fa-download"></i> Install</button>
@@ -563,7 +607,7 @@ body{background:#f6f5f9 !important}
                 <h2>PDFify</h2>
                 <ul>
                     <li><a href="/">Home</a></li>
-                    <li><a onclick="nativeShare()"><i class="fa-solid fa-share-nodes"></i> Share Website</a></li>
+                    <li><a href="/" onclick="nativeShare();return false;"><i class="fa-solid fa-share-nodes"></i> Share Website</a></li>
                 </ul>
             </div>
             <div class="footer-col">
