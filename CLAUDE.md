@@ -36,12 +36,13 @@ Avoid unnecessary new dependencies. Existing browser dependencies may include:
 - Font Awesome
 - Google Analytics
 
-## Dynamic color theme
+## Color theme
 
-- The optional rotating accent/background palette is isolated in the root `theme.js`.
-- Active pages load that file from the document head; keep palette and contrast logic there rather than duplicating it in page styles.
-- If `theme.js` is removed, each page falls back to its original embedded red-and-white theme.
-- Preserve the white tool surfaces and dark text; palette colors must keep readable contrast.
+- The rotating theme-color feature was removed on 2026-12-13 at the owner's
+  request. Pages use the fixed original red-and-white theme embedded in each
+  page. Do not re-add `theme.js` or any rotating/randomized color palette.
+- Preserve the white tool surfaces and dark text; colors must keep readable
+  contrast.
 
 ## Working with pages
 

@@ -6,11 +6,63 @@
 
 - [Home](https://pdfify.online/): Tool directory and introduction.
 - [All tools](https://pdfify.online/tools/): Browse available utilities.
-- [PDF to Word](https://pdfify.online/pdf-to-word/): Convert PDF documents to Word format.
-- [Word to PDF](https://pdfify.online/word-to-pdf/): Convert Word documents to PDF.
+
+## Tools
+
 - [Merge PDF](https://pdfify.online/merge-pdf/): Combine PDF files.
 - [Split PDF](https://pdfify.online/split-pdf/): Split a PDF into separate files.
-- [PDF to JPG](https://pdfify.online/pdf-to-jpg/): Convert PDF pages to images.
-- [JPG to PDF](https://pdfify.online/jpg-to-pdf/): Create PDF files from images.
+- [Remove Pages](https://pdfify.online/remove-pages/): Delete unwanted pages from a PDF.
+- [Extract Pages](https://pdfify.online/extract-pages/): Save selected pages as a new PDF.
+- [Organize PDF](https://pdfify.online/organize-pdf/): Reorder, rotate or delete PDF pages.
+- [Compress PDF](https://pdfify.online/compress-pdf/): Reduce PDF file size.
+- [Repair PDF](https://pdfify.online/repair-pdf/): Try to fix damaged PDF files.
+- [Scan to PDF](https://pdfify.online/scan-pdf/): Scan paper documents to PDF.
+- [OCR PDF](https://pdfify.online/ocr-pdf/): Make scanned PDFs searchable with OCR.
+- [JPG to PDF](https://pdfify.online/jpg-to-pdf/): Create PDF files from JPG images.
+- [PNG to PDF](https://pdfify.online/png-to-pdf/): Create PDF files from PNG images.
+- [Word to PDF](https://pdfify.online/word-to-pdf/): Convert Word documents to PDF.
+- [HTML to PDF](https://pdfify.online/html-to-pdf/): Convert HTML into a PDF document.
+- [Text to Document](https://pdfify.online/text-to-document/): Turn typed text into a formatted document.
+- [Excel to PDF](https://pdfify.online/excel-to-pdf/): Convert Excel spreadsheets to PDF.
+- [PowerPoint to PDF](https://pdfify.online/powerpoint-to-pdf/): Convert presentations to PDF.
+- [PDF to Word](https://pdfify.online/pdf-to-word/): Convert PDF documents to Word format.
+- [PDF to JPG](https://pdfify.online/pdf-to-jpg/): Convert PDF pages to JPG images.
+- [PDF to PNG](https://pdfify.online/pdf-to-png/): Convert PDF pages to PNG images.
+- [PDF to PowerPoint](https://pdfify.online/pdf-to-powerpoint/): Convert PDF pages to PowerPoint slides.
+- [PDF to PDF/A](https://pdfify.online/pdf-to-pdfa/): Convert PDFs to PDF/A for archiving.
+- [PDF to Excel](https://pdfify.online/pdf-to-excel/): Extract PDF tables into Excel.
+- [Copy PDF Text](https://pdfify.online/pdf-to-text/): Extract and copy text from a PDF.
+- [PDF to Markdown](https://pdfify.online/pdf-to-markdown/): Convert PDF content to Markdown.
+- [Edit PDF](https://pdfify.online/edit-pdf/): Add text, images and shapes to a PDF.
+- [Rotate PDF](https://pdfify.online/rotate-pdf/): Rotate PDF pages.
+- [Crop PDF](https://pdfify.online/crop-pdf/): Crop PDF page margins.
+- [Add Page Numbers](https://pdfify.online/add-page-numbers/): Add page numbers to a PDF.
+- [Watermark PDF](https://pdfify.online/watermark-pdf/): Add watermarks to PDF pages.
+- [Sign PDF](https://pdfify.online/sign-pdf/): Sign a PDF document.
+- [Redact PDF](https://pdfify.online/redact-pdf/): Black out sensitive information in a PDF.
+- [Unlock PDF](https://pdfify.online/unlock-pdf/): Remove PDF password protection you own.
+- [Pro PDF Edit](https://pdfify.online/pro-pdf-edit/): Advanced PDF editing tools.
+- [Protect PDF](https://pdfify.online/protect-pdf/): Password-protect a PDF.
+- [Compare PDF](https://pdfify.online/compare-pdf/): Compare the text of two PDFs.
+- [PDF Forms](https://pdfify.online/fill-pdf-form/): Fill in PDF form fields.
+- [Summarize PDF](https://pdfify.online/summarize-pdf/): Summarize a PDF document.
+- [Direct PDF Editor](https://pdfify.online/pdf-editor-direct/): Edit PDF text directly (beta).
+- [HTML Editor](https://pdfify.online/html-editor/): Write HTML with live preview.
+- [Markdown Editor](https://pdfify.online/markdown-editor/): Write Markdown with live preview.
+- [XML Formatter](https://pdfify.online/xml-tools/): Validate, format and minify XML.
+- [JSON Formatter](https://pdfify.online/json-tools/): Validate, format and minify JSON.
+- [Word Counter](https://pdfify.online/word-counter/): Count words, characters and reading time.
+- [SEO Checker](https://pdfify.online/seo-checker/): Check on-page SEO basics.
+- [WiFi Tools](https://pdfify.online/wifi-tools/): WiFi utilities.
+- [PDFify Image](https://pdfify.online/pdfify-image/): Image tools.
+
+## Company and legal
+
+- [Features](https://pdfify.online/features/): What PDFify offers.
+- [About](https://pdfify.online/about/): About PDFify Online.
+- [FAQ](https://pdfify.online/faq/): Frequently asked questions.
+- [Contact](https://pdfify.online/contact/): Contact PDFify.
+- [Mobile App](https://pdfify.online/mobile-app/): Install PDFify on your phone.
 - [Privacy policy](https://pdfify.online/privacy/): Privacy and data handling information.
 - [Terms](https://pdfify.online/terms/): Terms of service.
+- [Security](https://pdfify.online/security/): Security information.
