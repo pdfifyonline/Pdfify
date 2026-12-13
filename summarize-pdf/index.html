@@ -834,10 +834,12 @@ img{max-width:100%}
                 const type = fl.constructor.name, name = fl.getName(), id = 'ff' + i;
                 ui.fields.push({ name, type, id });
                 h += '<div class="opt"><label for="' + id + '">' + PF.esc(name) + '</label>';
-                if (type === 'PDFCheckBox') h += '<input type="checkbox" id="' + id + '">';
+                if (type === 'PDFCheckBox') h += '<input type="checkbox" id="' + id + '"' + (fl.isChecked && fl.isChecked() ? ' checked' : '') + '>';
                 else if (type === 'PDFDropdown' || type === 'PDFRadioGroup' || type === 'PDFOptionList') {
                     const o = fl.getOptions ? fl.getOptions() : [];
-                    h += '<select id="' + id + '"><option value="">-</option>' + o.map((x) => '<option>' + PF.esc(x) + '</option>').join('') + '</select>';
+                    const cur = fl.getSelected ? fl.getSelected() : [];
+                    const curArr = Array.isArray(cur) ? cur : (cur ? [cur] : []);
+                    h += '<select id="' + id + '"><option value="">-</option>' + o.map((x) => '<option' + (curArr.includes(x) ? ' selected' : '') + '>' + PF.esc(x) + '</option>').join('') + '</select>';
                 } else if (type === 'PDFTextField') h += '<input type="text" id="' + id + '" value="' + PF.esc(fl.getText() || '') + '">';
                 else { ui.fields.pop(); h = h.replace(/<div class="opt"><label[^>]*>[^<]*<\/label>$/, ''); return; }
                 h += '</div>';
