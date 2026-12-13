@@ -18,15 +18,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
     <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C3QDB80S0X"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-C3QDB80S0X');
-    </script>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <style>
 :root {
@@ -423,5 +415,72 @@ img{max-width:100%}
     </div></section>
     <section class="howto"><h2>Related pages</h2><div class="grid-cards"><a href="/faq/"><i class="fa-solid fa-circle-question"></i><span><b>FAQ</b><span>Answers to common questions.</span></span></a><a href="/about/"><i class="fa-solid fa-circle-info"></i><span><b>About us</b><span>What PDFify is and who it is for.</span></span></a><a href="/contact/"><i class="fa-solid fa-envelope"></i><span><b>Contact</b><span>Email us about a problem or idea.</span></span></a><a href="/security/"><i class="fa-solid fa-shield-halved"></i><span><b>Security</b><span>How your documents stay private.</span></span></a></div></section>
 </div>
+<script>
+/* PDFify analytics consent: Google Analytics loads only after the visitor accepts. */
+(function () {
+  var KEY = 'pdfify-analytics-consent';
+  var GA_ID = 'G-C3QDB80S0X';
+  function choice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadGA() {
+    if (window.__pdfifyGALoaded) return;
+    window.__pdfifyGALoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+  function disableGA() {
+    window['ga-disable-' + GA_ID] = true;
+    ['_ga', '_gid', '_gat'].forEach(function (n) {
+      document.cookie = n + '=; Max-Age=0; path=/';
+      document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname;
+    });
+  }
+  function banner() {
+    if (document.getElementById('pdfify-consent')) return;
+    var bar = document.createElement('div');
+    bar.id = 'pdfify-consent';
+    bar.setAttribute('role', 'dialog');
+    bar.setAttribute('aria-label', 'Analytics consent');
+    bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#fff;color:#1f2430;border:1px solid #e2e8f0;border-top:3px solid #c62828;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:14px 16px;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:0 auto;';
+    bar.innerHTML = '<p style="margin:0 0 10px;">We would like to use Google Analytics to understand how PDFify is used. It stays <b>off</b> unless you accept, and it never receives your documents. <a href="/privacy/" style="color:#c62828;">Privacy Policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+      '<button type="button" id="pdfify-consent-accept" style="background:#c62828;color:#fff;border:0;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Accept analytics</button>' +
+      '<button type="button" id="pdfify-consent-reject" style="background:#fff;color:#1f2430;border:1px solid #cbd5e1;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Reject</button></div>';
+    document.body.appendChild(bar);
+    document.getElementById('pdfify-consent-accept').onclick = function () { save('granted'); bar.remove(); loadGA(); };
+    document.getElementById('pdfify-consent-reject').onclick = function () { save('denied'); bar.remove(); disableGA(); };
+  }
+  function privacyChoices(tries) {
+    var foot = document.querySelector('footer');
+    if (!foot) { if (tries > 0) setTimeout(function () { privacyChoices(tries - 1); }, 300); return; }
+    if (document.getElementById('pdfify-privacy-choices')) return;
+    var p = document.createElement('p');
+    p.style.cssText = 'text-align:center;margin:8px 0 0;font-size:13px;';
+    var a = document.createElement('a');
+    a.id = 'pdfify-privacy-choices';
+    a.href = '#privacy-choices';
+    a.textContent = 'Privacy Choices';
+    a.style.color = 'inherit';
+    a.onclick = function (ev) { ev.preventDefault(); banner(); var b = document.getElementById('pdfify-consent'); if (b) b.scrollIntoView({ block: 'nearest' }); };
+    p.appendChild(a);
+    (foot.querySelector('.footer-bottom') || foot).appendChild(p);
+  }
+  function init() {
+    privacyChoices(10);
+    var c = choice();
+    if (c === 'granted') loadGA();
+    else if (c === 'denied') disableGA();
+    else banner();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
 </body>
 </html>

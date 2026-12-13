@@ -18,15 +18,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
     <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C3QDB80S0X"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-C3QDB80S0X');
-    </script>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <style>
 :root {
@@ -393,10 +385,86 @@ img{max-width:100%}
     <div class="tool-header-icon"><i class="fa-solid fa-user-shield"></i></div>
     <h1>Privacy Policy</h1>
     <p class="desc">How PDFify collects and uses information.</p>
-    <div class="doc">
-<p><i>Last updated: November 15, 2026</i></p><h2>1. Who we are</h2><p>PDFify Online ("PDFify", "we") operates the website pdfify.online from Muscat, Oman. Contact: <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a>.</p><h2>AI tools (Translate PDF and AI summary)</h2><p>All other PDFify tools run inside your browser and your files are not uploaded. The Translate PDF tool and the optional AI summary send the text of your PDF (not the file itself) to a free AI service on Cloudflare to get the result. The text is not stored by PDFify. Do not use these two tools for confidential documents.</p><h2>2. Your files</h2><p>PDFify tools process your files inside your browser. Your files are not uploaded to, stored on or accessible to PDFify.</p><h2>3. Information we collect</h2><ul><li><b>Usage data:</b> we use Google Analytics to understand how the website is used (pages visited, device and browser type, approximate location). This data does not contain your documents.</li><li><b>Messages:</b> if you email us, we keep your message and email address to reply.</li><li><b>Account data:</b> if you create an account, we store your email address, a secure hash of your password. This is stored by our service provider Supabase.</li></ul><h2>4. Cookies</h2><p>Google Analytics uses cookies to measure usage. You can block or delete cookies in your browser settings.</p><h2>5. Third-party services</h2><p>The website loads icons and fonts from content delivery networks (for example cdnjs.cloudflare.com) and analytics from Google. These services, and Supabase for accounts, may receive your IP address and browser details according to their own policies.</p><h2>6. Your choices</h2><p>You may ask us to access, correct or delete personal data we hold about you by emailing us.</p><h2>7. Children</h2><p>PDFify is not directed to children under 13 and we do not knowingly collect their personal data.</p><h2>8. Changes</h2><p>We may update this policy. The date at the top shows the latest version.</p>
+    <div class="doc"><p><i>Last updated: December 13, 2026</i></p>
+<h2>1. Who we are</h2><p>PDFify Online ("PDFify", "we") operates the website pdfify.online from Muscat, Oman. Contact: <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a>. PDFify has no user accounts: there is no sign-up or login, and we do not collect account or password data.</p>
+<h2>2. Your files</h2><p>Ordinary PDFify tools process your files inside your browser, on your own device. Your files are not uploaded to, stored on, or accessible to PDFify, and we cannot see or recover them. When you close or reload the page, the working copy in your browser is gone.</p>
+<h2>3. AI tools (only when switched on)</h2><p>A small number of optional AI features (such as Translate PDF and AI summary) work differently. They are off unless the site owner has configured an AI service. If such a feature is switched on and you choose to use it, only the text extracted from your PDF in your browser (not the PDF file itself) is sent to that AI service to produce the result. PDFify does not store that text. The AI service may process the text under its own terms, so do not use AI features for confidential documents.</p>
+<h2>4. Analytics (only with your consent)</h2><p>We would like to use Google Analytics to understand how the website is used (for example pages visited, device and browser type, and approximate location). Google Analytics is <b>off by default</b>: it is not loaded, and no analytics request is made, until you press "Accept analytics" on the consent banner. If you reject, or do nothing, analytics stays off. Your choice is saved in your browser's local storage so we do not ask on every page, and you can change it at any time using the "Privacy Choices" link in the footer. Analytics data does not contain your documents.</p>
+<h2>5. Cookies and local storage</h2><p>PDFify itself stores only your analytics choice in local storage. If you accept analytics, Google Analytics sets its own cookies to measure usage; you can block or delete cookies in your browser settings, and rejecting analytics in Privacy Choices stops further analytics collection from this browser.</p>
+<h2>6. Third-party services</h2><p>The website loads icons, fonts and tool libraries from content delivery networks (for example cdnjs.cloudflare.com, cdn.jsdelivr.net and unpkg.com), and, only after your consent, analytics from Google. Like any website request, loading these resources can reveal your IP address and browser details to those providers, who handle them under their own privacy policies. Links to our Facebook, Instagram and YouTube pages take you to those services.</p>
+<h2>7. Messages and retention</h2><p>If you email us, we keep your message and email address only as long as needed to reply and to keep a reasonable record of the conversation. We do not sell personal data.</p>
+<h2>8. Your choices</h2><p>You may ask us to access, correct or delete personal data we hold about you (in practice, mainly email correspondence) by emailing <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a>. You can change your analytics choice at any time via "Privacy Choices" in the footer.</p>
+<h2>9. Children</h2><p>PDFify is not directed to children under 13 and we do not knowingly collect their personal data.</p>
+<h2>10. Changes</h2><p>We may update this policy. The date at the top shows the latest version.</p>
     </div>
 </div>
 
+<script>
+/* PDFify analytics consent: Google Analytics loads only after the visitor accepts. */
+(function () {
+  var KEY = 'pdfify-analytics-consent';
+  var GA_ID = 'G-C3QDB80S0X';
+  function choice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadGA() {
+    if (window.__pdfifyGALoaded) return;
+    window.__pdfifyGALoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+  function disableGA() {
+    window['ga-disable-' + GA_ID] = true;
+    ['_ga', '_gid', '_gat'].forEach(function (n) {
+      document.cookie = n + '=; Max-Age=0; path=/';
+      document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname;
+    });
+  }
+  function banner() {
+    if (document.getElementById('pdfify-consent')) return;
+    var bar = document.createElement('div');
+    bar.id = 'pdfify-consent';
+    bar.setAttribute('role', 'dialog');
+    bar.setAttribute('aria-label', 'Analytics consent');
+    bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#fff;color:#1f2430;border:1px solid #e2e8f0;border-top:3px solid #c62828;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:14px 16px;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:0 auto;';
+    bar.innerHTML = '<p style="margin:0 0 10px;">We would like to use Google Analytics to understand how PDFify is used. It stays <b>off</b> unless you accept, and it never receives your documents. <a href="/privacy/" style="color:#c62828;">Privacy Policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+      '<button type="button" id="pdfify-consent-accept" style="background:#c62828;color:#fff;border:0;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Accept analytics</button>' +
+      '<button type="button" id="pdfify-consent-reject" style="background:#fff;color:#1f2430;border:1px solid #cbd5e1;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Reject</button></div>';
+    document.body.appendChild(bar);
+    document.getElementById('pdfify-consent-accept').onclick = function () { save('granted'); bar.remove(); loadGA(); };
+    document.getElementById('pdfify-consent-reject').onclick = function () { save('denied'); bar.remove(); disableGA(); };
+  }
+  function privacyChoices(tries) {
+    var foot = document.querySelector('footer');
+    if (!foot) { if (tries > 0) setTimeout(function () { privacyChoices(tries - 1); }, 300); return; }
+    if (document.getElementById('pdfify-privacy-choices')) return;
+    var p = document.createElement('p');
+    p.style.cssText = 'text-align:center;margin:8px 0 0;font-size:13px;';
+    var a = document.createElement('a');
+    a.id = 'pdfify-privacy-choices';
+    a.href = '#privacy-choices';
+    a.textContent = 'Privacy Choices';
+    a.style.color = 'inherit';
+    a.onclick = function (ev) { ev.preventDefault(); banner(); var b = document.getElementById('pdfify-consent'); if (b) b.scrollIntoView({ block: 'nearest' }); };
+    p.appendChild(a);
+    (foot.querySelector('.footer-bottom') || foot).appendChild(p);
+  }
+  function init() {
+    privacyChoices(10);
+    var c = choice();
+    if (c === 'granted') loadGA();
+    else if (c === 'denied') disableGA();
+    else banner();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
 </body>
 </html>

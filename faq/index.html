@@ -18,15 +18,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
     <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C3QDB80S0X"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-C3QDB80S0X');
-    </script>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <style>
 :root {
@@ -521,5 +513,72 @@ img{max-width:100%}
     <section class="howto faq"><h2>Common questions</h2><details><summary>Is PDFify really free?</summary><p>Yes. PDFify is a free online PDF converter and editor, and the tools are provided free of charge. Open a tool, choose your file, and download the result.</p></details><details><summary>Do I need an account or to sign up?</summary><p>No. The tools work without sign-up — everything runs in your browser, so you can start straight away.</p></details><details><summary>Are my files uploaded to a server?</summary><p>For ordinary PDF tools, no: your file is read by your own browser and the conversion happens on your device, so we do not receive, store or see your documents. The exception is the Translate PDF tool and the optional AI summary, which send the <i>text</i> of your PDF (not the file itself) to a free AI service; that text is not stored by PDFify, but please do not use those two tools for confidential documents. See the <a href="/privacy/">Privacy Policy</a> and <a href="/security/">Security</a> pages for details.</p></details><details><summary>Which file formats can I work with?</summary><p>PDF is at the centre, and the converters also cover Word (DOC, DOCX), Excel (XLS, XLSX), PowerPoint (PPT, PPTX), JPG and PNG images, HTML, Markdown and plain text. There are also developer tools for HTML, Markdown, XML and JSON. Browse the <a href="/features/">Features</a> page for the full list.</p></details><details><summary>What if my PDF is password protected?</summary><p>If you know the password, use <a href="/unlock-pdf/">Unlock PDF</a> to remove it first — the password is used only inside your browser and is not sent anywhere — then use the unlocked file in the other tools, as some of them cannot open a protected PDF directly. Only unlock documents you own or have the right to open, as stated in the <a href="/terms/">Terms of Service</a>. To add a password instead, use <a href="/protect-pdf/">Protect PDF</a>.</p></details><details><summary>Will my result have a watermark?</summary><p>No — PDFify does not add its own watermark to your results. The only watermark in a file is one you add yourself with the <a href="/watermark-pdf/">Watermark PDF</a> tool.</p></details><details><summary>Is there a file size limit?</summary><p>PDFify does not state a single fixed size limit, because processing happens on your device: how large a file you can handle depends on your device memory and browser, and very large files may be slow or fail. If that happens, try splitting the document first with <a href="/split-pdf/">Split PDF</a>. One stated limit: <a href="/edit-pdf/">Edit PDF</a> opens documents of up to 60 pages, so split longer files, edit the pages you need, then merge them back.</p></details><details><summary>Can I use PDFify on my phone?</summary><p>Yes. The tools run in your phone or tablet browser, and you can install PDFify as a web app for a home-screen icon — see <a href="/mobile-app/">Mobile App</a> for the steps. An Android APK is coming soon; there is no app-store app yet.</p></details><details><summary>How accurate is OCR?</summary><p>The <a href="/ocr-pdf/">OCR PDF</a> tool makes a scanned PDF searchable and selectable with text recognition. Accuracy depends on the scan: clear, straight, high-resolution pages recognise best, while blurry, skewed or handwritten pages will produce more mistakes. Always check the recognised text before relying on it.</p></details><details><summary>How do I install the PDFify app?</summary><p>PDFify is a web app (PWA). On Android, open pdfify.online in Chrome and tap <b>Install App</b> in the site menu, or use Chrome's own install option. On iPhone or iPad, open the site in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. Full steps are on the <a href="/mobile-app/">Mobile App</a> page.</p></details><details><summary>Does PDFify work offline?</summary><p>Partly. A service worker caches pages you have visited, so they may load again without a connection. But a tool you open for the first time may need the internet to load its libraries, and the AI tools always need a connection, so please do not rely on full offline use. Details are on the <a href="/mobile-app/">Mobile App</a> page.</p></details><details><summary>My PDF is damaged and will not open. Can you help?</summary><p>Try <a href="/repair-pdf/">Repair PDF</a>, which attempts to repair a damaged PDF so that it opens again. Repair is not guaranteed — if the file is badly corrupted, the tool may not be able to recover it.</p></details><details><summary>Will my converted document look exactly the same?</summary><p>We try to make the tools accurate, but PDFify is provided "as is" and results are not guaranteed to be error-free or suitable for a particular purpose. Complex layouts, fonts and tables can change during conversion, so always check important documents after converting them, as explained in the <a href="/terms/">Terms of Service</a>.</p></details><details><summary>How do I report a problem or ask a question?</summary><p>Email <a href="mailto:pdfify963@gmail.com">pdfify963@gmail.com</a> or use the <a href="/contact/">Contact page</a>. Please include the tool name, your file type, and the exact error message if you saw one — but do not send sensitive files or passwords.</p></details></section>
     <section class="howto"><h2>Related pages</h2><div class="grid-cards"><a href="/features/"><i class="fa-solid fa-star"></i><span><b>Features</b><span>See everything PDFify can do.</span></span></a><a href="/contact/"><i class="fa-solid fa-envelope"></i><span><b>Contact</b><span>Email us about a problem or idea.</span></span></a><a href="/security/"><i class="fa-solid fa-shield-halved"></i><span><b>Security</b><span>How your documents stay private.</span></span></a><a href="/mobile-app/"><i class="fa-solid fa-mobile-screen"></i><span><b>Mobile App</b><span>Install PDFify on your phone.</span></span></a></div></section>
 </div>
+<script>
+/* PDFify analytics consent: Google Analytics loads only after the visitor accepts. */
+(function () {
+  var KEY = 'pdfify-analytics-consent';
+  var GA_ID = 'G-C3QDB80S0X';
+  function choice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadGA() {
+    if (window.__pdfifyGALoaded) return;
+    window.__pdfifyGALoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+  function disableGA() {
+    window['ga-disable-' + GA_ID] = true;
+    ['_ga', '_gid', '_gat'].forEach(function (n) {
+      document.cookie = n + '=; Max-Age=0; path=/';
+      document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname;
+    });
+  }
+  function banner() {
+    if (document.getElementById('pdfify-consent')) return;
+    var bar = document.createElement('div');
+    bar.id = 'pdfify-consent';
+    bar.setAttribute('role', 'dialog');
+    bar.setAttribute('aria-label', 'Analytics consent');
+    bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#fff;color:#1f2430;border:1px solid #e2e8f0;border-top:3px solid #c62828;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:14px 16px;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:0 auto;';
+    bar.innerHTML = '<p style="margin:0 0 10px;">We would like to use Google Analytics to understand how PDFify is used. It stays <b>off</b> unless you accept, and it never receives your documents. <a href="/privacy/" style="color:#c62828;">Privacy Policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+      '<button type="button" id="pdfify-consent-accept" style="background:#c62828;color:#fff;border:0;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Accept analytics</button>' +
+      '<button type="button" id="pdfify-consent-reject" style="background:#fff;color:#1f2430;border:1px solid #cbd5e1;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;">Reject</button></div>';
+    document.body.appendChild(bar);
+    document.getElementById('pdfify-consent-accept').onclick = function () { save('granted'); bar.remove(); loadGA(); };
+    document.getElementById('pdfify-consent-reject').onclick = function () { save('denied'); bar.remove(); disableGA(); };
+  }
+  function privacyChoices(tries) {
+    var foot = document.querySelector('footer');
+    if (!foot) { if (tries > 0) setTimeout(function () { privacyChoices(tries - 1); }, 300); return; }
+    if (document.getElementById('pdfify-privacy-choices')) return;
+    var p = document.createElement('p');
+    p.style.cssText = 'text-align:center;margin:8px 0 0;font-size:13px;';
+    var a = document.createElement('a');
+    a.id = 'pdfify-privacy-choices';
+    a.href = '#privacy-choices';
+    a.textContent = 'Privacy Choices';
+    a.style.color = 'inherit';
+    a.onclick = function (ev) { ev.preventDefault(); banner(); var b = document.getElementById('pdfify-consent'); if (b) b.scrollIntoView({ block: 'nearest' }); };
+    p.appendChild(a);
+    (foot.querySelector('.footer-bottom') || foot).appendChild(p);
+  }
+  function init() {
+    privacyChoices(10);
+    var c = choice();
+    if (c === 'granted') loadGA();
+    else if (c === 'denied') disableGA();
+    else banner();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
 </body>
 </html>
