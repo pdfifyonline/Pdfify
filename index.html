@@ -21,7 +21,10 @@
     <!-- Google Search Console Verification Meta Tag -->
     <meta name="google-site-verification" content="f7a075e9edc2152b">
      
-    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
     <link rel="manifest" href="/manifest.webmanifest">
     <meta name="theme-color" content="#c62828">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -193,6 +196,51 @@ body{background:#f6f5f9 !important}
         "@type": "Person",
         "name": "Muhammad Kamran"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is PDFify really free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PDFify's PDF tools and converter are free to use in your browser, with no account and no payment needed to merge, split, compress, sign or convert your files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my files uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For ordinary PDF tools, no. Your files are processed in real time inside your own browser, so they stay on your device instead of being uploaded to a server. That keeps private documents private."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to create an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No sign-up is required. Open a tool, choose your file, and download the result. There is nothing to install and no login standing between you and your document."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PDFify work on mobile phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PDFify works on mobile, tablet and desktop browsers, so you can convert a PDF to Word, compress a large file or sign a document from your phone just as easily as from a computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which file formats can I convert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can convert PDF to Word, Excel, PowerPoint, JPG and PNG, and convert Word, Excel, PowerPoint, HTML, JPG and PNG files back to PDF, alongside editing, OCR, protection and page tools."
+          }
+        }
+      ]
     }
   ]
 }
@@ -235,6 +283,29 @@ img{max-width:100%}
 @media(min-width:700px){.tools-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1024px){.tools-grid{grid-template-columns:repeat(3,1fr)}.hero-title{font-size:46px}}
 @media(max-width:640px){.hero-title{font-size:31px}.hero-section{padding:28px 8px 6px}.tool-card{padding:18px}.logo{font-size:23px}.logo-heart{width:23px;height:23px}}
+
+.home-content{max-width:920px;margin:34px auto 10px;text-align:left}
+.home-content h2{font-size:27px;color:#1f2430;letter-spacing:-.4px;margin:34px 0 12px}
+.home-content h3{font-size:16px;color:#1f2430;margin:0 0 4px}
+.home-content p{font-size:15.5px;color:#4b5563;line-height:1.7;margin:0 0 12px}
+.home-content a{color:#c62828;font-weight:600;text-decoration:none}
+.home-content a:hover{text-decoration:underline}
+.pop-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0 6px}
+.pop-card{background:#fff;border:1px solid #f0e4e2;border-radius:14px;padding:16px 18px;box-shadow:0 3px 14px rgba(31,36,48,.05);display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.pop-card:hover{border-color:#e8c9c6}
+.pop-card .pop-icon{width:44px;height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;border-radius:11px;background:#c62828;color:#fff;font-size:19px}
+.pop-card p{font-size:14px;margin:0;line-height:1.5}
+.home-content .steps{list-style:none;counter-reset:step;padding:0;margin:14px 0 6px;display:grid;gap:12px}
+.home-content .steps li{background:#fff;border:1px solid #f0e4e2;border-radius:14px;padding:16px 18px 16px 62px;position:relative;font-size:15px;color:#4b5563;line-height:1.6;box-shadow:0 3px 14px rgba(31,36,48,.05)}
+.home-content .steps li::before{counter-increment:step;content:counter(step);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:#c62828;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.home-content .why{list-style:none;padding:0;margin:12px 0 6px;display:grid;gap:10px}
+.home-content .why li{font-size:15.5px;color:#4b5563;line-height:1.6;padding-left:30px;position:relative}
+.home-content .why li i{position:absolute;left:0;top:3px;color:#c62828}
+.home-content .faq details{background:#fff;border:1px solid #f0e4e2;border-radius:14px;padding:16px 18px;margin:0 0 10px;box-shadow:0 3px 14px rgba(31,36,48,.05)}
+.home-content .faq summary{font-weight:700;font-size:15.5px;color:#1f2430;cursor:pointer}
+.home-content .faq details p{margin:10px 0 0;font-size:15px}
+@media(min-width:700px){.pop-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.home-content h2{font-size:23px}.home-content{margin-top:22px}}
 </style>
 </head>
 <body>
@@ -266,9 +337,9 @@ img{max-width:100%}
 <div class="drawer-section">
             <p class="drawer-section-title">OFFICIAL CHANNELS</p>
             <ul>
-                <li><a href="https://fb.pdfify.online" target="_blank"><i class="fa-brands fa-facebook" style="color: #1877f2;"></i> Facebook Page</a></li>
-                <li><a href="https://insta.pdfify.online" target="_blank"><i class="fa-brands fa-instagram" style="color: #e4405f;"></i> Instagram</a></li>
-                <li><a href="https://www.youtube.com/@pdfify.online" target="_blank"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> YouTube Channel</a></li>
+                <li><a href="https://fb.pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" style="color: #1877f2;"></i> Facebook Page</a></li>
+                <li><a href="https://insta.pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color: #e4405f;"></i> Instagram</a></li>
+                <li><a href="https://www.youtube.com/@pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> YouTube Channel</a></li>
             </ul>
         </div>
 
@@ -598,6 +669,54 @@ img{max-width:100%}
             </section>
             <div style="text-align:center;margin:18px 0"><button id="show-more" class="tag-btn" onclick="toggleMoreTools()">Show more tools</button></div>
         </section>
+
+        <div class="home-content">
+            <section aria-labelledby="about-pdfify">
+                <h2 id="about-pdfify">Free online PDF tools &amp; converter</h2>
+                <p>PDFify Online is a free, real-time PDF converter and editor that works entirely in your browser. Whether you need to merge several documents into one file, split a long report into smaller parts, compress a PDF that is too large to email, sign a form, or convert between PDF, Word, JPG and PNG, the tool you need is only a tap away. There is no software to install and no account to create, so you can start working on your document straight away.</p>
+                <p>Because processing happens in real time on your own device, your files stay private. Ordinary PDF tools on PDFify do not upload your documents to a server, which makes the site a safe choice for contracts, invoices, assignments and personal paperwork. The same clean, fast experience works on mobile phones, tablets and desktop computers, so a file you receive on WhatsApp can be converted, compressed or signed and sent back within moments, wherever you are.</p>
+            </section>
+            <section aria-labelledby="popular-tools">
+                <h2 id="popular-tools">Popular PDF tools</h2>
+                <p>These are the tools people reach for most often. Each one opens instantly and works in the browser, with clear steps and a download at the end.</p>
+                <div class="pop-grid">
+                <a class="pop-card" href="/merge-pdf/"><span class="pop-icon"><i class="fa-solid fa-object-group" aria-hidden="true"></i></span><span><h3>Merge PDF</h3><p>Combine several PDF files into one document in the order you choose.</p></span></a>
+                <a class="pop-card" href="/compress-pdf/"><span class="pop-icon"><i class="fa-solid fa-compress" aria-hidden="true"></i></span><span><h3>Compress PDF</h3><p>Reduce a large PDF file size so it is easier to email and share.</p></span></a>
+                <a class="pop-card" href="/pdf-to-word/"><span class="pop-icon"><i class="fa-solid fa-file-word" aria-hidden="true"></i></span><span><h3>PDF to Word</h3><p>Convert a PDF into an editable Word document in your browser.</p></span></a>
+                <a class="pop-card" href="/split-pdf/"><span class="pop-icon"><i class="fa-solid fa-scissors" aria-hidden="true"></i></span><span><h3>Split PDF</h3><p>Split one PDF into separate files or extract the pages you need.</p></span></a>
+                <a class="pop-card" href="/jpg-to-pdf/"><span class="pop-icon"><i class="fa-solid fa-image" aria-hidden="true"></i></span><span><h3>JPG to PDF</h3><p>Turn JPG images and photos into a clean, shareable PDF file.</p></span></a>
+                <a class="pop-card" href="/sign-pdf/"><span class="pop-icon"><i class="fa-solid fa-signature" aria-hidden="true"></i></span><span><h3>Sign PDF</h3><p>Add your signature to a PDF document quickly, right on your device.</p></span></a>
+                <a class="pop-card" href="/ocr-pdf/"><span class="pop-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></span><span><h3>OCR PDF</h3><p>Make a scanned PDF searchable by recognising the text inside it.</p></span></a>
+                <a class="pop-card" href="/edit-pdf/"><span class="pop-icon"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></span><span><h3>Edit PDF</h3><p>Add text, images and shapes to a PDF page without extra software.</p></span></a>
+                </div>
+            </section>
+            <section aria-labelledby="how-it-works">
+                <h2 id="how-it-works">How PDFify works</h2>
+                <ol class="steps">
+                    <li><strong>Choose a tool.</strong> Pick from 43 free tools above, such as Merge PDF, Compress PDF or PDF to Word, or use the search box to find one by name.</li>
+                    <li><strong>Add your file.</strong> Select a PDF, Word, JPG or PNG file from your device, or drag and drop it onto the page. Your file is opened locally in the browser.</li>
+                    <li><strong>Download the result.</strong> PDFify processes the file in real time on your device, then gives you the finished document to download, save or share.</li>
+                </ol>
+            </section>
+            <section aria-labelledby="why-pdfify">
+                <h2 id="why-pdfify">Why use PDFify</h2>
+                <ul class="why">
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><strong>Completely free:</strong> merge, split, compress, sign and convert PDFs without paying or creating an account.</li>
+                    <li><i class="fa-solid fa-lock" aria-hidden="true"></i><strong>Private by design:</strong> ordinary tools process files on your device, so documents are not uploaded to a server.</li>
+                    <li><i class="fa-solid fa-bolt" aria-hidden="true"></i><strong>Fast and real-time:</strong> pages load quickly and conversion happens in the browser, with no waiting in a server queue.</li>
+                    <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i><strong>Works everywhere:</strong> the same tools run on mobile, tablet and desktop, with nothing to install.</li>
+                    <li><i class="fa-solid fa-toolbox" aria-hidden="true"></i><strong>43 tools in one place:</strong> conversion, editing, OCR, security, page management and document utilities together.</li>
+                </ul>
+            </section>
+            <section class="faq" aria-labelledby="home-faq">
+                <h2 id="home-faq">Frequently asked questions</h2>
+                <details><summary>Is PDFify really free to use?</summary><p>Yes. PDFify's PDF tools and converter are free to use in your browser, with no account and no payment needed to merge, split, compress, sign or convert your files.</p></details>
+                <details><summary>Are my files uploaded to a server?</summary><p>For ordinary PDF tools, no. Your files are processed in real time inside your own browser, so they stay on your device instead of being uploaded to a server. That keeps private documents private.</p></details>
+                <details><summary>Do I need to create an account?</summary><p>No sign-up is required. Open a tool, choose your file, and download the result. There is nothing to install and no login standing between you and your document.</p></details>
+                <details><summary>Does PDFify work on mobile phones?</summary><p>Yes. PDFify works on mobile, tablet and desktop browsers, so you can convert a PDF to Word, compress a large file or sign a document from your phone just as easily as from a computer.</p></details>
+                <details><summary>Which file formats can I convert?</summary><p>You can convert PDF to Word, Excel, PowerPoint, JPG and PNG, and convert Word, Excel, PowerPoint, HTML, JPG and PNG files back to PDF, alongside editing, OCR, protection and page tools.</p></details>
+            </section>
+        </div>
     </main>
 
     <!-- FOOTER -->
@@ -613,9 +732,9 @@ img{max-width:100%}
             <div class="footer-col">
                 <h2>Connect With Us</h2>
                 <ul class="social-icons-list" style="list-style:none;">
-                    <li><a href="https://fb.pdfify.online" target="_blank"><i class="fa-brands fa-facebook" style="color: #1877f2;"></i> Facebook Page</a></li>
-                    <li><a href="https://insta.pdfify.online" target="_blank"><i class="fa-brands fa-instagram" style="color: #e4405f;"></i> Instagram</a></li>
-                    <li><a href="https://www.youtube.com/@pdfify.online" target="_blank"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> YouTube Channel</a></li>
+                    <li><a href="https://fb.pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" style="color: #1877f2;"></i> Facebook Page</a></li>
+                    <li><a href="https://insta.pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color: #e4405f;"></i> Instagram</a></li>
+                    <li><a href="https://www.youtube.com/@pdfify.online" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> YouTube Channel</a></li>
                 </ul>
             </div>
             <div class="footer-col">
